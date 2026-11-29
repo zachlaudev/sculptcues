@@ -2,7 +2,7 @@
 title: "Sculpt vs Pilates: the real differences"
 description: "Sculpt vs Pilates explained: how mat Pilates, reformer, yoga sculpt and hot classes differ, and how instructors can describe each format clearly."
 pubDate: 2026-11-20
-updatedDate: 2026-11-28
+updatedDate: 2026-11-29
 author: "The Sculpt Cues Team"
 tags: ["Teaching craft", "Class planning"]
 faq:
@@ -77,7 +77,7 @@ If you teach a heated class, say so in the description, and say what the work ac
 
 ## How instructors can describe the class so people book the right one
 
-Write the class the way you teach it, not the way the timetable shorthand sounds. A clear description usually names four things: the format (music-driven strength, mat Pilates with added load, or yoga-based flow plus weights); the equipment; the feel (controlled and precise, or more athletic and playlist-led); and the conditions, including whether the room is heated and how long the class runs.
+Write the class the way you teach it, not the way the timetable shorthand sounds. A clear description usually names four things: the format (music-driven strength, mat Pilates with added load, or yoga-based flow plus weights); the equipment; the feel (controlled and precise, or more athletic and playlist-led); and the conditions, including whether the room is heated and how long the class runs. For a checklist and sample copy, read [How to write a sculpt class description](/blog/how-to-write-a-sculpt-class-description/).
 
 Then plan the class so it matches that promise. For a sculpt Flow, [plan it segment by segment](/blog/how-to-plan-a-sculpt-class/) and [build the playlist to the same shape](/blog/sculpt-class-music-bpm/). If you plan in Sculpt Cues, each Segment of the Flow is one song, so the sequence and the music stay together. Cue Coach can read the BPM of whatever is playing in the room and pulse Up and Down cues at half, single or double time. On Apple Watch, the same Flow shows the current Segment, the movements in it, and what comes next.
 
