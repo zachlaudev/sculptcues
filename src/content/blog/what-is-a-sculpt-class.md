@@ -2,7 +2,7 @@
 title: "What is a sculpt class? Formats, equipment and what to expect in your first class"
 description: "What a sculpt class is, how mat, barre, yoga, hot and reformer formats compare, what equipment to bring, and what to expect in your first class, including Apple Watch."
 pubDate: 2026-11-23
-updatedDate: 2026-11-28
+updatedDate: 2026-11-29
 author: "The Sculpt Cues Team"
 tags: ["Teaching craft", "Class planning"]
 faq:
@@ -97,7 +97,7 @@ If you are the one teaching, Sculpt Cues has Apple Watch support of its own. The
 
 ## For instructors
 
-If you teach sculpt, barre or mat Pilates, the useful part of this definition is the one you put in the class description: format, equipment, heat, and what a first-timer should bring. Then plan the class as a Flow, so the promise in the description matches the work in the room.
+If you teach sculpt, barre or mat Pilates, the useful part of this definition is the one you put in the class description: format, equipment, heat, and what a first-timer should bring. We have written that up in [How to write a sculpt class description](/blog/how-to-write-a-sculpt-class-description/). Then plan the class as a Flow, so the promise in the description matches the work in the room.
 
 ## Further inspiration
 
