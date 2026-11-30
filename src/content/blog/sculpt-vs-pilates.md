@@ -2,7 +2,7 @@
 title: "Sculpt vs Pilates: the real differences"
 description: "Sculpt vs Pilates explained: how mat Pilates, reformer, yoga sculpt and hot classes differ, and how instructors can describe each format clearly."
 pubDate: 2026-11-20
-updatedDate: 2026-11-29
+updatedDate: 2026-11-30
 author: "The Sculpt Cues Team"
 tags: ["Teaching craft", "Class planning"]
 faq:
@@ -22,6 +22,8 @@ draft: false
 Sculpt vs Pilates comes up every week at the front desk and in class descriptions. They are related, and they can complement each other, but they are not the same class. Pilates is a specific method that values controlled, precise movement and core stability. Sculpt is a broader label for music-driven, low-impact strength work, often with light dumbbells, that borrows from Pilates, yoga and group fitness.
 
 If you are choosing a class, start with the format, not the name on the timetable. If you are teaching, say plainly what people will actually do.
+
+When barre or Lagree is on the same board, [Sculpt vs barre vs Lagree](/blog/sculpt-vs-barre-vs-lagree/) is the companion comparison.
 
 ## Sculpt vs Pilates at a glance
 
