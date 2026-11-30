@@ -2,7 +2,7 @@
 title: "What is a sculpt class? Formats, equipment and what to expect in your first class"
 description: "What a sculpt class is, how mat, barre, yoga, hot and reformer formats compare, what equipment to bring, and what to expect in your first class, including Apple Watch."
 pubDate: 2026-11-23
-updatedDate: 2026-11-29
+updatedDate: 2026-11-30
 author: "The Sculpt Cues Team"
 tags: ["Teaching craft", "Class planning"]
 faq:
@@ -23,7 +23,7 @@ A sculpt class is a coach-led, full-body strength workout that uses lighter resi
 
 If you have been wondering what a sculpt class is, that is the short answer. The longer one matters, because "sculpt" is a category, not a single method. [Equinox describes a sculpt class](https://www.equinox.com/groupfitness/body-sculpt-class) as a full-body conditioning workout that builds strength and muscular endurance through controlled, low-impact movement with lighter weights. Look at a few studio timetables and you will also see yoga sculpt, barre sculpt, hot sculpt and reformer sculpt. They share a family resemblance, but the equipment and the room change how the class feels.
 
-If you are choosing a first class, read the description, not only the name. If you are teaching, say plainly what people will actually do. Our [sculpt vs Pilates guide](/blog/sculpt-vs-pilates/) covers how sculpt differs from the Pilates method; this post is about the class itself.
+If you are choosing a first class, read the description, not only the name. If you are teaching, say plainly what people will actually do. Our [sculpt vs Pilates guide](/blog/sculpt-vs-pilates/) covers how sculpt differs from the Pilates method; this post is about the class itself. If you are comparing sculpt with barre or Lagree, we have written that up in [Sculpt vs barre vs Lagree](/blog/sculpt-vs-barre-vs-lagree/).
 
 ## Is sculpt strength training?
 

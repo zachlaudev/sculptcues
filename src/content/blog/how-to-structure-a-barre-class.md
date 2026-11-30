@@ -2,6 +2,7 @@
 title: "How to structure a barre class: a 45-minute barre class plan"
 description: "How to structure a barre class: the order of sections, timings, counts and BPM, plus a complete 45-minute barre class plan with cues you can teach this week."
 pubDate: 2026-11-26
+updatedDate: 2026-11-30
 author: "The Sculpt Cues Team"
 tags: ["Class planning", "Teaching craft"]
 faq:
@@ -21,6 +22,8 @@ draft: false
 Most barre classes follow the same order: a standing warm-up in the centre of the room, upper body with light weights, thighs at the barre, seat (glutes) at the barre, core on the mat, and a stretch to finish. In a 45-minute class we give those sections roughly 5, 7, 8, 10, 9 and 6 minutes. Each Movement inside them is layered the same way: full range, then smaller range, then pulses, then a hold, then a stretch.
 
 That is the short answer to how to structure a barre class. The rest of this post is the long one: why the order works, how long each Movement should last on the music, and a complete 45-minute barre class plan with counts and cues.
+
+If students are asking how barre differs from sculpt or Lagree, we have a [comparison of the three](/blog/sculpt-vs-barre-vs-lagree/).
 
 ## The order of a barre class
 
