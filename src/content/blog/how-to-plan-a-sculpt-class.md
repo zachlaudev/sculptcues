@@ -2,7 +2,7 @@
 title: "How to Plan a Sculpt Class: 45-Minute Template & BPM Guide"
 description: "How to plan a sculpt class that flows: a 45-minute sculpt class template with timings, BPM ranges, movement ideas and a free printable class plan."
 pubDate: 2026-11-11
-updatedDate: 2026-11-25
+updatedDate: 2026-12-01
 author: "The Sculpt Cues Team"
 tags: ["Class planning", "Music"]
 faq:
@@ -28,6 +28,8 @@ A sculpt class mixes low-impact strength work with music: bodyweight, light dumb
 - **Build and release energy**, with a warm-up, a peak and a proper cool-down.
 
 If your plan does those three things, the details (which squat, which press) are yours to play with.
+
+Choosing the load for those Movements is covered in [What weights for a sculpt class?](/blog/sculpt-class-weights/).
 
 ## The 45-minute sculpt class template
 

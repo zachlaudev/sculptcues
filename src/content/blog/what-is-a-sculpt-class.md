@@ -2,7 +2,7 @@
 title: "What is a sculpt class? Formats, equipment and what to expect in your first class"
 description: "What a sculpt class is, how mat, barre, yoga, hot and reformer formats compare, what equipment to bring, and what to expect in your first class, including Apple Watch."
 pubDate: 2026-11-23
-updatedDate: 2026-11-30
+updatedDate: 2026-12-01
 author: "The Sculpt Cues Team"
 tags: ["Teaching craft", "Class planning"]
 faq:
@@ -55,6 +55,8 @@ For most mat and yoga sculpt classes, this is enough:
 - Water, and a towel if the room is heated
 
 [CorePower's Yoga Sculpt guide](https://www.corepoweryoga.com/blog/yoga-practice/yoga-sculpt-what-is-it-and-am-i-ready) notes that weights are optional, and that a lighter set is useful for the warm-up. Start lighter than you think in a first class. You can always pick up a heavier pair if the load feels easy and your form is solid.
+
+If you want more detail on choosing a lighter and heavier pair, and when to swap in a band or go without, we have written that up in [What weights for a sculpt class?](/blog/sculpt-class-weights/).
 
 Barre sculpt may add a barre, or the back of a chair, and a small ball. Reformer sculpt provides the machine; you usually do not bring your own springs. If the class description mentions gliders, ankle weights or a Pilates ball, the studio will often have them, but it is worth checking when you book.
 
