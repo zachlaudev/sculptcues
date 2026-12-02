@@ -2,6 +2,7 @@
 title: "30 sculpt class theme ideas for December, New Year and all year"
 description: "30 sculpt class theme ideas with energy, BPM bands, movement focus and cue lines, plus two fully built December and New Year classes you can teach this week."
 pubDate: 2026-11-21
+updatedDate: 2026-12-02
 author: "The Sculpt Cues Team"
 tags: ["Class planning", "Teaching craft"]
 faq:
@@ -20,7 +21,7 @@ If you are looking for sculpt class theme ideas, you do not need a new class for
 
 A theme is optional. [ACE's guide to building a class blueprint](https://www.acefitness.org/continuing-education/prosource/may-2016/5879/creating-a-class-blueprint-elevate-the-experience-through-proper-planning/) describes it as useful when it makes the experience more compelling, not as something every class must have. What does not work is a festive playlist over the same plan you taught in October. As Marie Wernicke writes for [Pilates Plans](https://www.pilatesplans.com/en/blog/christmas-reformer-class-ideas), the seasonal idea belongs in the structure, not only in the music.
 
-Below are 30 ideas, with energy, a BPM band, a movement focus and a cue line you can actually say. Two of them are written out as full 45-minute classes, one for December and one for the New Year. The same list also works if you want yoga sculpt intention ideas, or broader fitness class theme ideas for a barre or mat Pilates room.
+Below are 30 ideas, with energy, a BPM band, a movement focus and a cue line you can actually say. Two of them are written out as full 45-minute classes, one for December and one for the New Year. The same list also works if you want broader fitness class theme ideas for a barre or mat Pilates room. If you specifically want yoga sculpt intention ideas — the short line you offer at the start, rather than the class theme itself — we have written that up in [Yoga sculpt intention ideas](/blog/yoga-sculpt-intention-ideas/).
 
 ## What makes a theme work
 
