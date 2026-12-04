@@ -2,7 +2,7 @@
 title: "How to Plan a Sculpt Class: 45-Minute Template & BPM Guide"
 description: "How to plan a sculpt class that flows: a 45-minute sculpt class template with timings, BPM ranges, movement ideas and a free printable class plan."
 pubDate: 2026-11-11
-updatedDate: 2026-12-01
+updatedDate: 2026-12-04
 author: "The Sculpt Cues Team"
 tags: ["Class planning", "Music"]
 faq:
@@ -166,7 +166,7 @@ On the sequence above, that means teaching the standing Segments together, then 
 
 **60-minute sculpt class:** add a third strength section (a full-body combination works well) and a longer cool-down. Around 15 to 17 songs.
 
-The shape stays the same: warm up, build, peak, release.
+The shape stays the same: warm up, build, peak, release. If you are deciding which length to teach, or wondering how long a sculpt class usually runs — including yoga sculpt and hot sculpt — we have written that up in [How long is a sculpt class?](/blog/how-long-is-a-sculpt-class/).
 
 ## Your free printable sculpt class plan
 
