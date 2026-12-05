@@ -2,7 +2,7 @@
 title: "How to structure a barre class: a 45-minute barre class plan"
 description: "How to structure a barre class: the order of sections, timings, counts and BPM, plus a complete 45-minute barre class plan with cues you can teach this week."
 pubDate: 2026-11-26
-updatedDate: 2026-11-30
+updatedDate: 2026-12-05
 author: "The Sculpt Cues Team"
 tags: ["Class planning", "Teaching craft"]
 faq:
@@ -118,7 +118,7 @@ Hamstrings, hips, a seated twist, chest and shoulders, then a standing roll-up. 
 
 ## How to program a barre class
 
-This is the planning order we use:
+This is the planning order we use: For a longer menu of Movements to pick from in each Segment, see our [barre class exercises](/blog/barre-class-exercises/) list.
 
 1. **Choose the props first.** Barre Intensity's advice is to keep it to no more than two props per class, because the props shape the choreography. Weights and a ball is plenty.
 2. **Decide whether you plan to music or to time.** Some instructors write each section to the length of a song. Others write to a clock and let the music play underneath. Either works; mixing the two in one class is where people lose their place.
