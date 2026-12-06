@@ -2,6 +2,7 @@
 title: "How to write a sculpt class description that books the right students"
 description: "How to write a sculpt class description: what to include, sample copy for yoga, barre and Pilates sculpt, and the mistakes that book the wrong room."
 pubDate: 2026-11-29
+updatedDate: 2026-12-06
 author: "The Sculpt Cues Team"
 tags: ["Teaching craft", "Class planning"]
 faq:
@@ -26,7 +27,7 @@ If you teach, write the description the way you actually teach the class. If you
 
 [ACE's guidance on inclusive group fitness](https://www.acefitness.org/resources/pros/expert-articles/6407/how-to-create-an-inclusive-group-fitness-environment/), by Amber Long, starts earlier than the studio door. The first impression is often online, so the class description should be clear about the goals, the format and the experience. A genuine welcome to all levels and abilities can reduce fear and help someone decide to try the class. If the class is more advanced, the same advice is to say that too.
 
-The title has to match as well. In [ACE's class-blueprint article](https://www.acefitness.org/continuing-education/certified/gfi-special-issue-2017/6453/creating-a-class-blueprint-elevate-the-experience-through-proper-planning/), Daniel J. Green, drawing on planning advice from Jessica Matthews, makes the point that a name should attract the people the class is actually for. Their example is an entry-level boot camp titled "Morning Madness Boot Camp": it draws people who want an advanced workout and scares off the intended room. "Sculpt" on its own can do the same thing, because the word covers yoga sculpt, barre sculpt, Pilates sculpt and a gym strength class.
+The title has to match as well. In [ACE's class-blueprint article](https://www.acefitness.org/continuing-education/certified/gfi-special-issue-2017/6453/creating-a-class-blueprint-elevate-the-experience-through-proper-planning/), Daniel J. Green, drawing on planning advice from Jessica Matthews, makes the point that a name should attract the people the class is actually for. Their example is an entry-level boot camp titled "Morning Madness Boot Camp": it draws people who want an advanced workout and scares off the intended room. "Sculpt" on its own can do the same thing, because the word covers yoga sculpt, barre sculpt, Pilates sculpt and a gym strength class. If you are still choosing the title itself, our [Pilates, barre and sculpt class names](/blog/pilates-barre-sculpt-class-names/) list has 48 ideas and a simple formula.
 
 ## What to include in a sculpt class description
 
