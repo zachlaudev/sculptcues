@@ -2,6 +2,7 @@
 title: "Sculpt class warm-up: a two-song warm-up with counts and cues"
 description: "A sculpt class warm-up you can teach tomorrow: two songs, ten Movements, counts at 108 and 114 BPM, the cues to say, and swaps for barre, mat Pilates and hot sculpt."
 pubDate: 2026-11-24
+updatedDate: 2026-12-07
 author: "The Sculpt Cues Team"
 tags: ["Class planning", "Cueing"]
 faq:
@@ -116,7 +117,7 @@ Teach the same Movements, but make the warm-up feel easier than you would in an 
 
 - **Teaching new choreography.** The warm-up is for patterns people already know. Save the new combination for the second working Segment, once everyone is warm and following your count.
 - **Loading the legs twice.** Forty squats in the warm-up, then squats in the first leg Segment, then lunges, then squat pulses in the finisher: each part looks fine on its own, but across the class the legs end up doing most of the work. Count squats and lunges across the whole Flow, not one song at a time.
-- **Long static holds.** Holding a hamstring stretch for 30 seconds in minute two takes the pace out of class. Keep the warm-up moving and save the long holds for the cool-down.
+- **Long static holds.** Holding a hamstring stretch for 30 seconds in minute two takes the pace out of class. Keep the warm-up moving and save the long holds for the cool-down. Our [Pilates cool down](/blog/pilates-cool-down/) has a five-minute sequence for the end of class, with the holds timed.
 - **Starting at finisher energy.** If your first track is your loudest, there is nowhere left to build to.
 
 ## Sculpt class warm-up: quick answers
