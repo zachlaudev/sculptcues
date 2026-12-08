@@ -2,7 +2,7 @@
 title: "Sculpt class warm-up: a two-song warm-up with counts and cues"
 description: "A sculpt class warm-up you can teach tomorrow: two songs, ten Movements, counts at 108 and 114 BPM, the cues to say, and swaps for barre, mat Pilates and hot sculpt."
 pubDate: 2026-11-24
-updatedDate: 2026-12-07
+updatedDate: 2026-12-08
 author: "The Sculpt Cues Team"
 tags: ["Class planning", "Cueing"]
 faq:
@@ -107,7 +107,7 @@ A mat Pilates warm-up usually starts on the floor. Keep the same principle (rehe
 4. Bridge with a slow roll up and down: 6 reps.
 5. Cat-cow on all fours: 6 reps, then a short plank hold before the main series.
 
-Music matters less here, but if you use it, pick something under 110 BPM so breath and count do not fight each other. Our [sculpt vs Pilates guide](/blog/sculpt-vs-pilates/) covers how the two formats differ more broadly.
+Music matters less here, but if you use it, pick something under 110 BPM so breath and count do not fight each other. Our [sculpt vs Pilates guide](/blog/sculpt-vs-pilates/) covers how the two formats differ more broadly. For a full Pilates warm up, with the cues and breath counts written out, see our [Pilates warm up](/blog/pilates-warm-up/).
 
 ## Hot sculpt warm-up
 

@@ -2,6 +2,7 @@
 title: "Pilates cool down: a five-minute sequence for mat, barre and sculpt"
 description: "A Pilates cool down you can teach tomorrow: two slow songs, eight stretches with timings and cues, plus barre and sculpt swaps and how to pick cool-down music."
 pubDate: 2026-12-07
+updatedDate: 2026-12-08
 author: "The Sculpt Cues Team"
 tags: ["Class planning", "Teaching craft"]
 faq:
@@ -80,7 +81,7 @@ The same rule from our [sculpt class music guide](/blog/sculpt-class-music-bpm/)
 
 Most of us improvise the last five minutes, which is why it gets cut. In the Sculpt Cues class planner we save the cool-down as its own Segment at the end of every Flow, with the stretches as Movements in teaching order, so it is there every week and timed like the rest. On Apple Watch you see the current Segment, a timer and what comes next, so you can stay on the mat with the room instead of checking your phone.
 
-Your Pilates cool down is also the mirror of your warm-up. If you want the other end of class, our [sculpt class warm-up](/blog/sculpt-class-warm-up/) has two songs, ten Movements and the counts to teach them.
+Your Pilates cool down is also the mirror of your warm-up. If you want the other end of class, our [sculpt class warm-up](/blog/sculpt-class-warm-up/) has two songs, ten Movements and the counts to teach them. For a mat-based start, our [Pilates warm up](/blog/pilates-warm-up/) is a five-minute floor sequence, timed in breaths.
 
 <a href="https://apps.apple.com/app/apple-store/id6831637468?pt=128746925&ct=site-blog-pilates-cool-down&mt=8" data-app-store>Get Sculpt Cues on the App Store</a> to save this cool-down as a Segment you can drop into every Flow.
 
