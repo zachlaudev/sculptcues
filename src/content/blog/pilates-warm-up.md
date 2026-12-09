@@ -2,6 +2,7 @@
 title: "Pilates warm up: a five-minute sequence for mat, barre and sculpt"
 description: "A Pilates warm up you can teach tomorrow: two songs of breath, imprint and release, cat stretch and spinal rotation, with cues, timings and barre and sculpt swaps."
 pubDate: 2026-12-08
+updatedDate: 2026-12-09
 author: "The Sculpt Cues Team"
 tags: ["Class planning", "Teaching craft"]
 faq:
@@ -29,7 +30,7 @@ ACE makes a similar point from the group-fitness side. In [Do it Better: Dynamic
 We plan the first five minutes around three jobs:
 
 - **Find the breath.** If people hold their breath here, they will hold it in the Hundred. Set the inhale and the exhale before you ask for anything harder.
-- **Rehearse the pelvis.** Neutral and imprint show up all class. Practise both slowly, while everyone is still on their back, before anyone has to hold a tabletop.
+- **Rehearse the pelvis.** Neutral and imprint show up all class. Practise both slowly, while everyone is still on their back, before anyone has to hold a tabletop. For word-for-word neutral and imprint cues, see our [Pilates cues library](/blog/pilates-cues/).
 - **Read the room.** This is when you see a stiff upper back, knees that do not like kneeling, and who is new. Those are the people you offer an option to first.
 
 ## The five-minute Pilates warm up sequence

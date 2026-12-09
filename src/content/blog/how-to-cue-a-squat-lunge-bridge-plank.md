@@ -2,6 +2,7 @@
 title: "How to cue a squat, lunge, glute bridge and plank in a sculpt class"
 description: "How to cue a squat, curtsy lunge, glute bridge and plank in a group class: word-for-word cues, when to say them on the beat, and the fix for each common mistake."
 pubDate: 2026-11-25
+updatedDate: 2026-12-09
 author: "The Sculpt Cues Team"
 tags: ["Cueing", "Teaching craft"]
 faq:
@@ -20,7 +21,7 @@ draft: false
 
 To cue a squat in a group class, name the Movement, give one set-up cue, give one action cue, and say all of it two to four beats before the room moves. "Squat. Feet hip-width, toes slightly out. Sit back like there's a chair behind you." Then watch, and correct one thing at a time. The same pattern works for a lunge, a glute bridge and a plank.
 
-The hard part of cueing a sculpt class is not knowing what good form looks like. It is fitting the right five words into the two seconds you have before the next rep, over music, to a room of 20 people at different levels. This post is the word-for-word version: what we say for four Movements we put in nearly every sculpt Flow, when we say it, and what we say when it goes wrong.
+The hard part of cueing a sculpt class is not knowing what good form looks like. It is fitting the right five words into the two seconds you have before the next rep, over music, to a room of 20 people at different levels. This post is the word-for-word version: what we say for four Movements we put in nearly every sculpt Flow, when we say it, and what we say when it goes wrong. If you teach mat Pilates, our [Pilates cues library](/blog/pilates-cues/) has word-for-word cues for breathing, neutral spine, the Hundred, Roll Up, Single Leg Stretch and Swan.
 
 ## The cueing pattern we use
 
