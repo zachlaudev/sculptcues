@@ -2,6 +2,7 @@
 title: "What weights for a sculpt class? Dumbbells, bands and going without"
 description: "Sculpt class weights: how to choose a lighter and heavier pair, when to use bands or bodyweight, and how to cue load in a yoga sculpt or sculpt class."
 pubDate: 2026-12-01
+updatedDate: 2026-12-10
 author: "The Sculpt Cues Team"
 tags: ["Class planning", "Teaching craft"]
 faq:
@@ -72,7 +73,7 @@ A sculpt class with no equipment is still a sculpt class. Bodyweight can load a 
 
 Ankle weights and a small ball show up in some rooms, especially barre-influenced classes. They change the lever and the feel, so only plan them if you have actually built the Segment around them. If they are optional extras in a cupboard, say so in the [class description](/blog/how-to-write-a-sculpt-class-description/).
 
-When you are planning the Flow, write the option into the Movement, not as an afterthought at the front of the room. "Weights down, same tempo" should be as clear as the heavier option.
+When you are planning the Flow, write the option into the Movement, not as an afterthought at the front of the room. "Weights down, same tempo" should be as clear as the heavier option. For planning a room of first-timers, see our guide to [yoga sculpt for beginners](/blog/yoga-sculpt-for-beginners/).
 
 ## How to cue the load
 
