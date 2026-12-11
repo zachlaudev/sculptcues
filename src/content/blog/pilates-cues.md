@@ -2,6 +2,7 @@
 title: "Pilates cues: a mat Pilates cue library for instructors"
 description: "Pilates cues for mat instructors: word-for-word setup, action and imagery cues for breathing, neutral spine, the Hundred, Roll Up, Single Leg Stretch and Swan."
 pubDate: 2026-12-09
+updatedDate: 2026-12-11
 author: "The Sculpt Cues Team"
 tags: ["Cueing", "Teaching craft"]
 faq:
@@ -101,7 +102,7 @@ A cue card is one Movement, written the way you will say it:
 1. **Setup cue.** Where to be.
 2. **Action cue.** What to do, and on which breath.
 3. **Imagery or tactile option.** One picture or one self-touch.
-4. **Beginner option.** The easier version, written out, so you can offer it to the whole room.
+4. **Beginner option.** The easier version, written out, so you can offer it to the whole room. If you are getting ready to teach for the first time, see our guide to [teaching your first Pilates class](/blog/teaching-your-first-pilates-class/).
 
 ## Keep your cues with the class
 
