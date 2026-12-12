@@ -2,7 +2,7 @@
 title: "How to cue a squat, lunge, glute bridge and plank in a sculpt class"
 description: "How to cue a squat, curtsy lunge, glute bridge and plank in a group class: word-for-word cues, when to say them on the beat, and the fix for each common mistake."
 pubDate: 2026-11-25
-updatedDate: 2026-12-09
+updatedDate: 2026-12-12
 author: "The Sculpt Cues Team"
 tags: ["Cueing", "Teaching craft"]
 faq:
@@ -30,7 +30,7 @@ SilverSneakers' instructor training gives a clean four-layer model in its [lesso
 1. **Name it.** "Squat." One word, on the beat.
 2. **Set it up.** One to three cues for position, from the ground up.
 3. **Refine it.** One correction at a time, said positively.
-4. **Give it a reason, then motivate.** "This is the strength you use getting out of a chair." "Four more."
+4. **Give it a reason, then motivate.** "This is the strength you use getting out of a chair." "Four more." For phrases that encourage without judging, see our guide to [motivational cues for fitness instructors](/blog/motivational-cues-for-fitness-instructors/).
 
 The same lesson makes two points we would underline. Cue with as few words as possible, four to two beats ahead of the change. And say what to do, not what not to do: "knees follow your toes" lands better than "don't let your knees cave".
 
