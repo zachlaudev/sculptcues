@@ -2,6 +2,7 @@
 title: "Yoga sculpt intention ideas: how to set and cue one in class"
 description: "Yoga sculpt intention ideas you can offer in class: how an intention differs from a theme, when to set it, and cue lines that fit a music-led sculpt Flow."
 pubDate: 2026-12-02
+updatedDate: 2026-12-13
 author: "The Sculpt Cues Team"
 tags: ["Teaching craft", "Class planning"]
 faq:
@@ -38,7 +39,7 @@ The [Yoga Teacher Journey guide for teachers](https://yogateacherjourney.com/set
 
 [Kripalu's note on sankalpa](https://kripalu.org/living-kripalu/starting-your-day-sankalpa-power-intention) is the other useful rule: keep the wording positive and present. Turn "I will not rush" into "I have time for this," or use a single word, such as patience, ease or consistency. People will not remember a paragraph once the playlist is at working tempo.
 
-Write the line down before you teach. If you plan the class as a Flow, put it in the notes for the first Segment and again for the close, so you are not inventing it at the door. Do not set it over the first downbeat of a working track. [Cueing to the beat](/blog/how-to-cue-sculpt-to-the-beat/) already asks you to speak the next Movement before the count; the intention belongs in the quiet, not in the eight-count.
+Write the line down before you teach. If you plan the class as a Flow, put it in the notes for the first Segment and again for the close, so you are not inventing it at the door. Do not set it over the first downbeat of a working track. [Cueing to the beat](/blog/how-to-cue-sculpt-to-the-beat/) already asks you to speak the next Movement before the count; the intention belongs in the quiet, not in the eight-count. For the welcome and closing lines around it, see our guide to writing a [yoga sculpt class script](/blog/yoga-sculpt-class-script/).
 
 ## Yoga sculpt intention ideas you can cue
 
