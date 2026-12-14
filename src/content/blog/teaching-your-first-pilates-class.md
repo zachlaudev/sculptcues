@@ -2,6 +2,7 @@
 title: "Teaching your first Pilates class: how to prepare, what to say and a simple mat plan"
 description: "Tips for teaching your first Pilates class: plan a simple mat Flow you could teach twice, write your cues, rehearse out loud, and know what to say if you lose your place."
 pubDate: 2026-12-11
+updatedDate: 2026-12-14
 author: "The Sculpt Cues Team"
 tags: ["Teaching craft", "Class planning"]
 faq:
@@ -24,7 +25,7 @@ This guide is for new mat Pilates instructors, and for sculpt or barre instructo
 
 Keep the first class simple. Saran Pilates, in [7 Things to Help New Pilates Instructors](https://saranpilates.com/blog/7-things-to-help-out-new-pilates-instructors/), advises new instructors to teach what they actually know and skip fancy flows seen on Instagram: "If it doesn't feel natural in your body, it probably won't land well when you teach it either." Gabrielle Saran writes that in her first few months she stuck to almost the same class each time, just switching the order of a few exercises.
 
-Plan for timing to go either way. Premium Pilates, in [How to Prepare for Your First Class as a Pilates Instructor](https://www.premiumpilates.com.au/blog/how-to-prepare-for-your-first-class-as-a-pilates-instructor), points out that a first class can run fast because nerves speed you up, or run long because you packed in too much. So plan a little more than you need, and decide in advance which Segments you could shorten. Their other advice is to write the plan down and keep it close, even if you never look at it, because knowing it is there is calming.
+Plan for timing to go either way. Premium Pilates, in [How to Prepare for Your First Class as a Pilates Instructor](https://www.premiumpilates.com.au/blog/how-to-prepare-for-your-first-class-as-a-pilates-instructor), points out that a first class can run fast because nerves speed you up, or run long because you packed in too much. So plan a little more than you need, and decide in advance which Segments you could shorten. Their other advice is to write the plan down and keep it close, even if you never look at it, because knowing it is there is calming. For the planning process itself, from choosing a focus to timing each Segment, see our guide to [how to plan a Pilates class](/blog/how-to-plan-a-pilates-class/).
 
 ## Try every Movement before you teach it
 
