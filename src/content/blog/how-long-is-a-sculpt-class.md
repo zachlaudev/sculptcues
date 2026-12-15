@@ -1,7 +1,8 @@
 ---
-title: "How long is a sculpt class? 45, 60 and express formats"
-description: "How long is a sculpt class, including yoga sculpt and hot sculpt: typical 45- and 60-minute formats, plus how to plan a 30-minute express class."
+title: "How long is a CorePower Yoga Sculpt class? 60 minutes"
+description: "CorePower Yoga Sculpt is 60 minutes. Most CorePower classes run 60 too; Strength X is 45. How long other sculpt classes last, and 30-minute express."
 pubDate: 2026-12-04
+updatedDate: 2026-12-15
 author: "The Sculpt Cues Team"
 tags: ["Teaching craft", "Class planning"]
 faq:
@@ -18,7 +19,7 @@ faq:
 draft: false
 ---
 
-A sculpt class is usually 45 or 60 minutes long, but the timetable, not the name, is the source of truth. [CorePower Yoga's class guide](https://www.corepoweryoga.com/blog/health-and-wellness/cpy-class-breakdown-what-class-should-i-take) lists Yoga Sculpt at 60 minutes. [Equinox's Rhythmic Sculpt](https://www.equinox.com/articles/2025/01/rhythmic-sculpt-a-new-signature-class) is written as a 45-minute class, and 45-minute Body Sculpt slots show up on current club schedules. If you are booking, read the start and end time. If you are teaching, pick a length and plan the Flow to it.
+A CorePower Yoga Sculpt class is 60 minutes long. [CorePower Yoga's class guide](https://www.corepoweryoga.com/blog/health-and-wellness/cpy-class-breakdown-what-class-should-i-take) lists Yoga Sculpt at 60 minutes in a heated room, and most other CorePower studio classes on the same table run 60 minutes too; CorePower Strength X is the 45-minute exception. Outside CorePower, a sculpt class is usually 45 or 60 minutes, depending on the studio. [Equinox's Rhythmic Sculpt](https://www.equinox.com/articles/2025/01/rhythmic-sculpt-a-new-signature-class) is written as a 45-minute class, and 45-minute Body Sculpt slots show up on current club schedules. If you are booking, read the start and end time. If you are teaching, pick a length and plan the Flow to it.
 
 If you want the shape inside those minutes, our [how to plan a sculpt class](/blog/how-to-plan-a-sculpt-class/) guide is the 45-minute template, with shorter and longer adaptations. This post is about how long the class itself runs, and how that changes by format.
 
@@ -43,6 +44,21 @@ This is the question hiding inside a lot of "how long is a sculpt class" searche
 CorePower's own comparison table lists Yoga Sculpt at 60 minutes. The same July 2026 guide, written by Sarah Sung, describes it as a heated, high-intensity class that combines yoga, strength work with light weights and cardio, and the "what to expect" section repeats the 60-minute length. [CorePower's first-class tips](https://www.corepoweryoga.com/content/first-timers-studio) also talk about working "every muscle and every emotion in just 60 minutes."
 
 That is CorePower's in-studio format, not a universal yoga sculpt rule. Other studios run yoga-based sculpt classes at 45 or 50 minutes. If the listing does not show an end time, ask when you book.
+
+## How long are CorePower classes?
+
+If your question was "how long are CorePower classes" in general, the answer is mostly 60 minutes. [CorePower's class guide](https://www.corepoweryoga.com/blog/health-and-wellness/cpy-class-breakdown-what-class-should-i-take) lists these in-studio lengths:
+
+| CorePower class | Listed length |
+|---|---|
+| Yoga Sculpt (YS) | 60 minutes |
+| CorePower 2 (C2) | 60 minutes |
+| CorePower 1 (C1) | 60 minutes |
+| CorePower Strength X (CSX) | 45 minutes |
+| Hot Power Fusion (HPF) | 60 minutes |
+| CoreRestore (CR) | 60 minutes |
+
+So a CorePower class is usually an hour, whichever format you book. Check the timetable at your studio anyway, especially for special events or shorter formats that are not in this table.
 
 ## How long are hot sculpt classes?
 

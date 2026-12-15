@@ -1,7 +1,8 @@
 ---
-title: "What to wear to a sculpt class: clothes, shoes and what to bring"
-description: "What to wear to a sculpt class, including yoga sculpt and hot sculpt: fitted clothes, grip socks or barefoot, and a simple packing list for your first class."
+title: "What to wear to a sculpt or yoga sculpt class, and shoes"
+description: "What to wear to a sculpt class: fitted, moisture-wicking clothes, bare feet or grip socks instead of trainers, and what to pack for yoga sculpt and heat."
 pubDate: 2026-12-03
+updatedDate: 2026-12-15
 author: "The Sculpt Cues Team"
 tags: ["Teaching craft", "Class planning"]
 faq:
@@ -16,7 +17,7 @@ faq:
 draft: false
 ---
 
-The short answer to what to wear to a sculpt class is simple: fitted, breathable clothes you can move in on the mat, and almost never your trainers. The longer answer depends on the format. Yoga sculpt, hot sculpt, barre sculpt and a gym body sculpt class do not all make the same request, and the shoes-versus-socks question is the one that catches people out.
+To a sculpt class, wear fitted, breathable clothes you can move in on the mat, and go barefoot or in grip socks rather than trainers. Beyond that, it depends on the format. Yoga sculpt, hot sculpt, barre sculpt and a gym body sculpt class do not all make the same request, and the shoes-versus-socks question is the one that catches people out.
 
 If you teach, this is also the kit list worth putting in the [class description](/blog/how-to-write-a-sculpt-class-description/), so first-timers do not have to guess. If you are walking in for the first time, the [what is a sculpt class](/blog/what-is-a-sculpt-class/) guide covers the formats and the equipment; this post is the clothes, the feet and what to pack.
 

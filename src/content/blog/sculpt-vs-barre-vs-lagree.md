@@ -1,7 +1,8 @@
 ---
-title: "Sculpt vs barre vs Lagree: the real differences"
-description: "Sculpt vs barre vs Lagree: how they differ in equipment, pace and feel, and how to choose the right class — or describe the one you teach."
+title: "Barre vs sculpt vs Lagree: what's the difference?"
+description: "Barre vs sculpt: sculpt is fuller-range, music-led strength with weights. Barre is small pulses and holds at a barre. Lagree is slow Megaformer work."
 pubDate: 2026-11-30
+updatedDate: 2026-12-15
 author: "The Sculpt Cues Team"
 tags: ["Teaching craft", "Class planning"]
 faq:
@@ -18,7 +19,7 @@ faq:
 draft: false
 ---
 
-Sculpt, barre and Lagree can all be low-impact strength work, and they can sit on the same timetable, but they are not the same class. Sculpt is usually music-driven, fuller-range work with light weights. Barre uses the ballet barre, small-range reps and held positions. Lagree is a separate method, taught on a spring-loaded Megaformer at a deliberately slow tempo.
+The difference between barre and sculpt is range and equipment. Sculpt is usually fuller-range, music-led strength work with light weights, built from squats, lunges, rows and presses. Barre uses the ballet barre for small-range reps, pulses and holds, mostly for thighs, seat and posture. Lagree is a separate method again, taught on a spring-loaded Megaformer at a deliberately slow tempo.
 
 If you are choosing a class, start with the equipment and the pace, not the word "sculpt" on the board. If you are teaching, say plainly which one you actually teach.
 
