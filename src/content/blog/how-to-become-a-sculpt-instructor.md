@@ -1,7 +1,8 @@
 ---
-title: "How to become a sculpt instructor in the US, UK, Australia and Singapore"
-description: "How to become a sculpt instructor: training paths, US, UK, Australia and Singapore requirements, and how to teach your first class."
+title: "Sculpt instructor training: how to get certified"
+description: "Sculpt instructor training: there's no single sculpt licence. Start with a group fitness, Pilates or yoga credential, add sculpt training, then audition."
 pubDate: 2026-11-27
+updatedDate: 2026-12-15
 author: "The Sculpt Cues Team"
 tags: ["Teaching craft", "Class planning"]
 faq:
@@ -18,7 +19,7 @@ faq:
 draft: false
 ---
 
-There isn't one official "sculpt instructor" licence. The usual path is a recognised group fitness, Pilates or yoga foundation, the first-aid or CPR credentials your country or employer asks for, a sculpt-specific training or studio programme, then practice teaching and an audition. What that looks like in the US, the UK, Australia and Singapore is different, and the studio you want to teach at may add its own training on top.
+To become a certified sculpt instructor, start with a recognised group fitness, Pilates or yoga certification, then add a sculpt-specific training. There isn't one official "sculpt instructor" licence, but the usual path continues with the first-aid or CPR credentials your country or employer asks for, a sculpt-specific training or studio programme, then practice teaching and an audition. What that looks like in the US, the UK, Australia and Singapore is different, and the studio you want to teach at may add its own training on top.
 
 ## Start with the class you want to teach
 
@@ -63,6 +64,15 @@ Most hiring processes still come down to a class you teach in front of someone. 
 Write the class down. Our [45-minute sculpt class template](/blog/how-to-plan-a-sculpt-class/) and a two-song [sculpt class warm-up](/blog/sculpt-class-warm-up/) give you a structure you can reuse. Build it as a Flow in Sculpt Cues if you want the plan on your iPhone, with Cue Coach reading the BPM in the room and Apple Watch support so the current Segment is on your wrist.
 
 When you audition, teach a short, clear class, not your hardest choreography. Show that you can set up a Movement, count it in, and keep the room together on the downbeat.
+
+## Sculpt certification vs sculpt instructor training
+
+"Sculpt certification", "sculpt instructor certification" and "sculpt instructor training" usually come down to two separate steps:
+
+- **A foundation certification.** A group fitness, Pilates or yoga teaching credential, such as ACE's Group Fitness Instructor certification in the US, a Level 2 group training qualification in the UK, or Certificate III in Fitness in Australia. This is the part studios and insurers tend to ask for first.
+- **Sculpt-specific training.** A studio or method programme, such as CorePower's 50-hour Yoga Sculpt teacher training, that teaches the format itself: weighted sequencing, music and cueing. It shows you can teach that style. It does not replace the foundation or any registry step where you live.
+
+Before you pay for a sculpt certification online or in person, ask which of the two it is, and check it against the requirements of the studio you want to teach at.
 
 ## How long does this take?
 
