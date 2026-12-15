@@ -2,7 +2,7 @@
 title: "How to structure a barre class: a 45-minute barre class plan"
 description: "How to structure a barre class: the order of sections, timings, counts and BPM, plus a complete 45-minute barre class plan with cues you can teach this week."
 pubDate: 2026-11-26
-updatedDate: 2026-12-05
+updatedDate: 2026-12-15
 author: "The Sculpt Cues Team"
 tags: ["Class planning", "Teaching craft"]
 faq:
@@ -40,7 +40,7 @@ Where studios differ is whether arms come before or after the barre: BarreConcep
 | 30:00–39:00 | Core | Mat | 2 | 110–122 |
 | 39:00–45:00 | Stretch | Mat, then standing | 1–2 | Under 100 |
 
-For a reference point, IDEA's [sample barre-cardio-core class](https://www.ideafit.com/sample-class-barre-cardio-core/) uses 125–130 BPM for its warm-up and core, 130–140 for its cardio section and 100–120 for the cool-down. Our ranges sit a little lower because there is no cardio section here, and small-range work is easier to cue at a steadier tempo. Our [sculpt class music guide](/blog/sculpt-class-music-bpm/) explains how to choose and count tracks.
+For a reference point, IDEA's [sample barre-cardio-core class](https://www.ideafit.com/sample-class-barre-cardio-core/) uses 125–130 BPM for its warm-up and core, 130–140 for its cardio section and 100–120 for the cool-down. Our ranges sit a little lower because there is no cardio section here, and small-range work is easier to cue at a steadier tempo. Our [sculpt class music guide](/blog/sculpt-class-music-bpm/) explains how to choose and count tracks. For barre playlists, including BPM by section and pairing songs for the left and right sides, see our guide to [barre class music](/blog/barre-class-music/).
 
 ## How long each barre Movement should last
 
