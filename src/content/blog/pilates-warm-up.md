@@ -2,7 +2,7 @@
 title: "Pilates warm up: a five-minute sequence for mat, barre and sculpt"
 description: "A Pilates warm up you can teach tomorrow: two songs of breath, imprint and release, cat stretch and spinal rotation, with cues, timings and barre and sculpt swaps."
 pubDate: 2026-12-08
-updatedDate: 2026-12-09
+updatedDate: 2026-12-16
 author: "The Sculpt Cues Team"
 tags: ["Class planning", "Teaching craft"]
 faq:
@@ -76,7 +76,7 @@ If you are running short, take a repetition off each Movement. Do not skip the b
 
 ## Pilates warm up music
 
-If you play music, stay around 90 to 110 BPM, with a steady pulse and no build into a drop. Our [sculpt class music guide](/blog/sculpt-class-music-bpm/) puts sculpt warm-up tracks around 100 to 115 BPM. For a breath-led Pilates warm up, sit at the slower end of that, or just under it. Instrumental tracks make it easier to hear a quiet breath cue.
+If you play music, stay around 90 to 110 BPM, with a steady pulse and no build into a drop. Our [sculpt class music guide](/blog/sculpt-class-music-bpm/) puts sculpt warm-up tracks around 100 to 115 BPM. For a breath-led Pilates warm up, sit at the slower end of that, or just under it. Instrumental tracks make it easier to hear a quiet breath cue. For music across the whole class, with BPM by section, volume tips and a 45-minute playlist layout, see our guide to [Pilates class music](/blog/pilates-class-music/).
 
 Some rooms teach this warm-up with no music. That is fine. The breath is the clock.
 
