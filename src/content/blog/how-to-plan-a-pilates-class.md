@@ -2,6 +2,7 @@
 title: "How to plan a Pilates class: a step-by-step method for mat instructors"
 description: "How to plan a Pilates class as a mat instructor: set one focus, choose body positions first, fill each Segment, plan transitions and options, and time the class."
 pubDate: 2026-12-14
+updatedDate: 2026-12-18
 author: "The Sculpt Cues Team"
 tags: ["Class planning", "Pilates"]
 faq:
@@ -26,7 +27,7 @@ Before choosing a Movement, write one line about the class: who is in the room, 
 
 Lottie Murphy, writing in [How to Plan a Pilates Class: A 5-Step Framework for New Teachers](https://www.lottiemurphy.com/journal/how-to-plan-a-pilates-class), puts it as starting "with a feeling, not a list of exercises", and asks how you want clients to feel when they walk out. STRENGTH Collective's [How to Plan a Pilates Class That Flows](https://www.strengthinthecity.com/collective/resources/how-to-plan-a-pilates-class) gives the same advice, with examples such as "a long spine after a week hunched over a laptop".
 
-One focus also gives you a reason to cut a Movement later. If it does not serve the focus or prepare the body for it, it is a candidate to go.
+One focus also gives you a reason to cut a Movement later. If it does not serve the focus or prepare the body for it, it is a candidate to go. If you want that focus to run through the whole class, our [Pilates class themes](/blog/pilates-class-themes/) lists 24 themes and builds one into a 45-minute mat class.
 
 ## Choose positions before Movements
 
