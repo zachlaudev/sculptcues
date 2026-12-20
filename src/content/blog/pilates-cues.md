@@ -2,7 +2,7 @@
 title: "Pilates cues: a mat Pilates cue library for instructors"
 description: "Pilates cues for mat instructors: word-for-word setup, action and imagery cues for breathing, neutral spine, the Hundred, Roll Up, Single Leg Stretch and Swan."
 pubDate: 2026-12-09
-updatedDate: 2026-12-11
+updatedDate: 2026-12-20
 author: "The Sculpt Cues Team"
 tags: ["Cueing", "Teaching craft"]
 faq:
@@ -85,7 +85,7 @@ Two fixes we use often. In the Hundred, if the arms flap from the elbow, cue "st
 | "Tighten your core" | "Zip up from your pubic bone to your belly button." |
 | "Use your powerhouse" | "Scoop your belly in, like you're making a hollow in the sand." |
 
-The scooping image comes from the Isacowitz and Clippinger excerpt: draw the abdominal wall inward, as if scooping a hollow in the sand at the beach.
+The scooping image comes from the Isacowitz and Clippinger excerpt: draw the abdominal wall inward, as if scooping a hollow in the sand at the beach. Centering on that middle is one of the six [Pilates principles](/blog/pilates-principles/), and our guide to them gives a cue for each one.
 
 For pelvic floor cues, keep it light and optional: "Gently lift the pelvic floor as you breathe out." If someone has a pelvic floor concern, or pain during a Movement, suggest they check with a qualified professional.
 
