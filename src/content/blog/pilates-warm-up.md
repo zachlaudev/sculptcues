@@ -1,8 +1,8 @@
 ---
-title: "Pilates warm up: a five-minute sequence for mat, barre and sculpt"
-description: "A Pilates warm up you can teach tomorrow: two songs of breath, imprint and release, cat stretch and spinal rotation, with cues, timings and barre and sculpt swaps."
+title: "Pilates warm up exercises list: 7 moves in five minutes"
+description: "Pilates warm up exercises: seven mat moves, from seated breathing to side-lying spinal rotation, with cues and breath counts, in a five-minute sequence."
 pubDate: 2026-12-08
-updatedDate: 2026-12-16
+updatedDate: 2026-12-21
 author: "The Sculpt Cues Team"
 tags: ["Class planning", "Teaching craft"]
 faq:
@@ -17,9 +17,9 @@ faq:
 draft: false
 ---
 
-A Pilates warm up should take about five minutes, start with the breath, and move the spine and hips through the positions the rest of class will use. It is not a smaller workout, and it is not a set of long stretches. IDEA's piece on [stretching from warm-ups to cool-downs](https://www.ideafit.com/the-role-of-stretching-exercises-from-warm-ups-to-cool-downs-0/) puts the split simply: the warm-up is the time to move; the cool-down is the time to hold still.
+Our Pilates warm up exercises list has seven moves: seated breathing, lateral breathing on your back, imprint and release, a slow bridge, knee folds, cat stretch and side-lying spinal rotation. We teach all seven in about five minutes, across two songs, and count breaths rather than eight-counts.
 
-Below is the warm-up we teach at the start of a 45-minute mat Pilates class. It is two songs and seven Movements, timed in breaths rather than eight-counts. There are swaps for barre and sculpt, and a short note on warm-up music.
+The two tables below give the amount and the cue for each move, in the order we teach them at the start of a 45-minute mat Pilates class. Further down there are swaps for barre and sculpt, a note on warm-up stretches, and warm-up music.
 
 ## What a Pilates warm up is for
 
@@ -33,7 +33,7 @@ We plan the first five minutes around three jobs:
 - **Rehearse the pelvis.** Neutral and imprint show up all class. Practise both slowly, while everyone is still on their back, before anyone has to hold a tabletop. For word-for-word neutral and imprint cues, see our [Pilates cues library](/blog/pilates-cues/).
 - **Read the room.** This is when you see a stiff upper back, knees that do not like kneeling, and who is new. Those are the people you offer an option to first.
 
-## The five-minute Pilates warm up sequence
+## Pilates warm up exercises: the five-minute sequence, move by move
 
 Two songs, about two and a half minutes each. Count breaths. A slow Pilates breath is long enough that you do not need the beat to keep the room together.
 
@@ -67,6 +67,12 @@ The short mat Pilates list in our [sculpt class warm-up](/blog/sculpt-class-warm
 About five minutes in a 45-minute class. That is the warm-up slot in our [45-minute class template](/blog/how-to-plan-a-sculpt-class/), from 0:00 to 5:00. In a 60-minute class, add a short third piece before the first working Segment: scapula slides on all fours, or a few arm circles sitting tall.
 
 If you are running short, take a repetition off each Movement. Do not skip the breathing. It is the part that sets the pace for everything after it.
+
+## Pilates warm up stretches: keep them moving
+
+Some people arrive expecting to stretch first. We keep the long holds out of the warm-up. IDEA's piece on [stretching from warm-ups to cool-downs](https://www.ideafit.com/the-role-of-stretching-exercises-from-warm-ups-to-cool-downs-0/) quotes Bracko saying that "[static] stretching is not a warm-up and does not get the muscles ready for more intense work", and describes static stretches as holds of 20 to 60 seconds.
+
+The stretching in this warm-up moves instead. The cat stretch rounds and lengthens the spine, and the side-lying spinal rotation opens the chest and the front of the shoulder. Neither one stops. If someone wants a longer hamstring or hip stretch, tell them it comes at the end, in the [Pilates cool down](/blog/pilates-cool-down/).
 
 ## Barre and sculpt warm-up swaps
 
