@@ -2,6 +2,7 @@
 title: "Pilates class themes: 24 ideas and a themed mat class plan"
 description: "Pilates class themes for mat instructors: 24 ideas, from rotation and centre line to Christmas, plus one theme built into a 45-minute mat class."
 pubDate: 2026-12-18
+updatedDate: 2026-12-22
 author: "The Sculpt Cues Team"
 tags: ["Class planning", "Pilates"]
 faq:
@@ -53,7 +54,7 @@ She also separates a theme from a body part: a theme is "more conceptual". "Abs"
 | 23 | Christmas: the long drive | Hip flexor stretch, Spine Twist, Chest Opener | "Undo the hours in the car." |
 | 24 | The slow week between Christmas and New Year | Spine articulation, gentle core, longer stretches | "Nothing to make up for today." |
 
-Themes 1 to 20 suit any week of the year. Body Harmonics founder [Margot McKinnon](https://www.bodyharmonics.com/53-class-theme-ideas-for-pilates-instructors/) lists many of the same ideas in her 53 Pilates class theme ideas, including rotation, flexion and extension, balance, and building up to Plank. Niche Pilates Studio's [25 Pilates class themes](https://nichepilatesstudio.com/blog/pilates-class-themes/) (9 April 2025) sorts its list into everyday themes, such as contralateral, rotation and hip stability, and fun or holiday ones, such as soundtrack classes and "Snow Angels".
+Themes 1 to 20 suit any week of the year. Body Harmonics founder [Margot McKinnon](https://www.bodyharmonics.com/53-class-theme-ideas-for-pilates-instructors/) lists many of the same ideas in her 53 Pilates class theme ideas, including rotation, flexion and extension, balance, and building up to Plank. Niche Pilates Studio's [25 Pilates class themes](https://nichepilatesstudio.com/blog/pilates-class-themes/) (9 April 2025) sorts its list into everyday themes, such as contralateral, rotation and hip stability, and fun or holiday ones, such as soundtrack classes and "Snow Angels". If your theme is one prop through the class, our guide to [Pilates props](/blog/pilates-props/) covers what the ring, ball, bands and light weights are for, with a 45-minute ring class.
 
 ## How to build a themed mat class
 
