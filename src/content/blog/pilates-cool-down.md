@@ -1,8 +1,8 @@
 ---
-title: "Pilates cool down: a five-minute sequence for mat, barre and sculpt"
-description: "A Pilates cool down you can teach tomorrow: two slow songs, eight stretches with timings and cues, plus barre and sculpt swaps and how to pick cool-down music."
+title: "Pilates cool down exercises: 8 stretches in five minutes"
+description: "Pilates cool down exercises: eight stretches in five minutes, from Spine Stretch Forward to knees to chest, with cues and 15 to 30 second holds."
 pubDate: 2026-12-07
-updatedDate: 2026-12-08
+updatedDate: 2026-12-23
 author: "The Sculpt Cues Team"
 tags: ["Class planning", "Teaching craft"]
 faq:
@@ -17,13 +17,13 @@ faq:
 draft: false
 ---
 
-A Pilates cool down should take about five minutes, slow the breath and heart rate, and stretch what the class worked hardest: spine, side body, hips and hamstrings. That is the whole job. ACE's Amber Long, writing about [why to stay for the cool-down](https://www.acefitness.org/resources/everyone/blog/6926/three-reasons-to-stay-for-the-cool-down/), puts it in the same frame: classes typically finish with three to five minutes of lower-intensity movement and stretching, roughly 10% of the total workout time.
+Our Pilates cool down exercises are eight stretches: Spine Stretch Forward, the Saw, Mermaid, a seated forward fold, figure four, a hamstring stretch, a supine twist and knees to chest. We teach all eight in about five minutes, across two slow songs, and time the holds in breaths rather than eight-counts.
 
-Below is the cool-down we teach at the end of a 45-minute mat Pilates class. It is two slow songs and eight stretches, timed in breaths and holds. There are also swaps for barre and sculpt, and a short section on cool-down music.
+The two tables below give the time and the cue for each stretch, in the order we teach them at the end of a 45-minute mat Pilates class. Further down there is how long a cool-down should be, cool-down stretches when hips or hamstrings feel tight, swaps for barre and sculpt, and cool-down music.
 
 ## What a cool-down is for (and what it is not)
 
-It is worth being honest with your room. A 2018 review in *Sports Medicine* by Bas Van Hooren and Jonathan Peake, [Do We Need a Cool-Down After Exercise?](https://link.springer.com/article/10.1007/s40279-018-0916-2), found that most evidence shows active cool-downs do not significantly reduce muscle soreness. So we never promise "this stops you being sore tomorrow".
+A 2018 review in *Sports Medicine* by Bas Van Hooren and Jonathan Peake, [Do We Need a Cool-Down After Exercise?](https://link.springer.com/article/10.1007/s40279-018-0916-2), found that most evidence shows active cool-downs do not significantly reduce muscle soreness. So we never promise "this stops you being sore tomorrow".
 
 What the review did find is that most people perceive a cool-down as worthwhile, and it suggests keeping one low to moderate in intensity and impact. For a group class, the practical reasons are simpler anyway:
 
@@ -31,7 +31,7 @@ What the review did find is that most people perceive a cool-down as worthwhile,
 - **Use the warm tissue.** Long holds belong at the end. IDEA's piece on [stretching from warm-ups to cool-downs](https://www.ideafit.com/the-role-of-stretching-exercises-from-warm-ups-to-cool-downs-0/) sums it up neatly: the warm-up is the time to move; the cool-down is the time to hold still.
 - **Close the class.** A clear last line is what people remember on the drive home.
 
-## The five-minute Pilates cool down sequence
+## Pilates cool down exercises: the five-minute sequence, stretch by stretch
 
 Two songs under 100 BPM, about two and a half minutes each. Song 1 is seated and keeps a little movement. Song 2 is on your back and is mostly holds. Hold each static stretch 15 to 30 seconds, which is the range both ACE and IDEA give for a group cool-down.
 
@@ -63,7 +63,15 @@ Finish with one closing line and then stop talking. If you opened class with an 
 
 About 10% of class. That is four and a half minutes in a 45-minute class, which is why we teach two songs. In a 60-minute class, add a third song: a low lunge for the hip flexors and a thread-the-needle for the upper back before you go to your back.
 
+ACE's Amber Long, writing about [why to stay for the cool-down](https://www.acefitness.org/resources/everyone/blog/6926/three-reasons-to-stay-for-the-cool-down/), notes that classes typically finish with three to five minutes of lower-intensity movement and stretching, roughly 10% of the total workout time.
+
 If you are running over, shorten the working Segments, not the cool-down. People notice a cool-down that gets squeezed to 40 seconds, and the class ends on a scramble. Our [45-minute class template](/blog/how-to-plan-a-sculpt-class/) keeps the last three minutes clear for exactly this reason.
+
+## Pilates cool down stretches for tight hips and hamstrings
+
+Some people come to a mat Pilates class mainly for the stretching at the end, often because their hips or hamstrings feel tight. After a mat class with a lot of bridging, side-lying legs or seated work, we give figure four and the hamstring stretch the full 30 seconds on each side. IDEA's piece on [stretching from warm-ups to cool-downs](https://www.ideafit.com/the-role-of-stretching-exercises-from-warm-ups-to-cool-downs-0/) says most experts agree static stretching "is perhaps the most appropriate choice during the warm-down or cool-down", and suggests holding each stretch 15 to 30 seconds.
+
+Keep the stretches still. No bouncing in the forward fold, and no pulling the knee harder on the second side of the supine twist. If 30 seconds is not enough for someone, the low lunge and thread-the-needle from the 60-minute version above work as two extra stretches at the end of a 45-minute class too. Hold each for three slow breaths, then let the room sit up.
 
 ## Barre and sculpt cool down swaps
 
