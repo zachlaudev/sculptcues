@@ -2,7 +2,7 @@
 title: "How to plan a Pilates class: a step-by-step method for mat instructors"
 description: "How to plan a Pilates class as a mat instructor: set one focus, choose body positions first, fill each Segment, plan transitions and options, and time the class."
 pubDate: 2026-12-14
-updatedDate: 2026-12-18
+updatedDate: 2026-12-24
 author: "The Sculpt Cues Team"
 tags: ["Class planning", "Pilates"]
 faq:
@@ -53,7 +53,7 @@ Transitions are where a class loses time, and where students get confused. Read 
 
 - Keep Movements in the same position together, rather than going back, side, back, side.
 - When a Segment works one side, plan how the room moves to the other side, ideally without everyone turning around for no reason.
-- Write the transition cue you will say, such as "Roll onto your right side, hips stacked."
+- Write the transition cue you will say, such as "Roll onto your right side, hips stacked." For the words to say at each change of position, from lying to seated to side-lying and onto all fours, see our guide to [Pilates transitions](/blog/pilates-transitions/).
 
 ## Write the options before class
 
