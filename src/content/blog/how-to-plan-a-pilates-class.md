@@ -2,7 +2,7 @@
 title: "How to plan a Pilates class: a step-by-step method for mat instructors"
 description: "How to plan a Pilates class as a mat instructor: set one focus, choose body positions first, fill each Segment, plan transitions and options, and time the class."
 pubDate: 2026-12-14
-updatedDate: 2026-12-24
+updatedDate: 2026-12-26
 author: "The Sculpt Cues Team"
 tags: ["Class planning", "Pilates"]
 faq:
@@ -59,7 +59,7 @@ Transitions are where a class loses time, and where students get confused. Read 
 
 A group class usually has a range of levels in it. STRENGTH Collective describes a group plan as "one class at three intensities", and suggests jotting an easier and a harder route for every part before you teach it, so you are not inventing them mid-sentence.
 
-For each Segment, note one easier option and, if the room is experienced, one harder option. Keep them short enough to say in one breath.
+For each Segment, note one easier option and, if the room is experienced, one harder option. Keep them short enough to say in one breath. For a list of base versions and the cue for each one, see our guide to [Pilates modifications for beginners](/blog/pilates-modifications-for-beginners/).
 
 ## Time it, then trim
 
