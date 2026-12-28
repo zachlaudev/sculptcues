@@ -2,6 +2,7 @@
 title: "Sculpt sequence ideas: 4 complete sequences with reps, counts and BPM"
 description: "Four sculpt sequence ideas you can teach this week: full body, arms and upper back, glutes and legs, and core, with reps, counts and BPM for every movement."
 pubDate: 2026-11-22
+updatedDate: 2026-12-28
 author: "The Sculpt Cues Team"
 tags: ["Class planning", "Teaching craft"]
 faq:
@@ -72,7 +73,7 @@ This is the sculpt arm sequence we reach for when the legs have already been wor
 | 1 | Bicep curl, then tricep kickback | 8 curls (16 counts), 8 kickbacks, 8-count hold in the kickback | Single | Elbows stay close; the hinge stays still for the kickbacks |
 | 2 | Lateral raise, then pulse | 8 raises (16 counts), 8 pulses, 8-count hold | Single, then double | Lead with the elbows; stop at shoulder height |
 
-ACE's back-exercise research in that same workout article found the bent-over row to be a strong option for the upper back, so it opens this sequence.
+ACE's back-exercise research in that same workout article found the bent-over row to be a strong option for the upper back, so it opens this sequence. To teach arm work as a weekly series, with one change each week, see our [bridal arms series](/blog/bridal-arms-series/).
 
 ## 3. Glutes and legs sequence
 
