@@ -115,6 +115,13 @@ const jsonLd = graph([...(includeApp ? [softwareApplication()] : []), ...schema]
         for (const e of entries) if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
       }, { threshold: 0.12 });
       document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+      document.querySelectorAll('.prose table').forEach((table) => {
+        if (table.parentElement?.classList.contains('table-scroll')) return;
+        const wrap = document.createElement('div');
+        wrap.className = 'table-scroll';
+        table.parentNode?.insertBefore(wrap, table);
+        wrap.appendChild(table);
+      });
     </script>
   </body>
 </html>

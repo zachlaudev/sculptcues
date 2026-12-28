@@ -68,6 +68,7 @@ import Page from '../layouts/Page.astro';
 <style>
   .form { display: grid; gap: 12px; max-width: 420px; margin-top: 8px; }
   .form input { border-radius: 999px; padding: 15px 20px; font-size: 16px; color: var(--cream); background: transparent; border: none; }
+  .form input:focus-visible { outline: 2px solid var(--peach); outline-offset: 3px; }
   .form input::placeholder { color: var(--muted); }
   .msg { margin-top: 16px; color: var(--muted); max-width: 32em; }
 </style>

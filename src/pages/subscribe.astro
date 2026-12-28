@@ -82,7 +82,8 @@ const cards = [
   .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 36px 0 28px; }
   .card { border-radius: 18px; padding: 18px 14px; font-size: 15px; font-weight: 500; }
   form { display: flex; gap: 10px; max-width: 480px; margin: 0 auto; position: relative; }
-  form input[type='email'] { flex: 1; border-radius: 999px; padding: 15px 20px; font-size: 15px; color: var(--cream); font-family: inherit; outline: none; }
+  form input[type='email'] { flex: 1; border-radius: 999px; padding: 15px 20px; font-size: 15px; color: var(--cream); font-family: inherit; }
+  form input[type='email']:focus-visible { outline: 2px solid var(--peach); outline-offset: 3px; }
   form input::placeholder { color: var(--faint); }
   .hp { position: absolute; left: -9999px; height: 0; width: 0; opacity: 0; }
   .form-msg { margin-top: 14px; min-height: 1.5em; font-size: 14px; color: var(--peach); }
