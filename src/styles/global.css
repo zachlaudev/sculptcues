@@ -26,7 +26,8 @@
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; scroll-padding-top: 92px; }
+[hidden] { display: none !important; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; scroll-padding-top: 120px; color-scheme: dark; overflow-x: clip; }
 body {
   font-family: var(--sans);
   color: var(--cream);
@@ -34,7 +35,7 @@ body {
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
   min-height: 100vh;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 img { max-width: 100%; display: block; }
 a { color: inherit; }
@@ -121,7 +122,13 @@ section { padding: clamp(72px, 10vw, 128px) 0; }
   max-width: 100%;
   border: 1px solid var(--line);
   border-radius: 16px;
-  background: rgba(255, 247, 240, 0.03);
+  background:
+    linear-gradient(90deg, rgba(20, 10, 10, 0.92), transparent 28px) left / 28px 100% no-repeat local,
+    linear-gradient(270deg, rgba(20, 10, 10, 0.92), transparent 28px) right / 28px 100% no-repeat local,
+    linear-gradient(90deg, rgba(255, 114, 90, 0.28), transparent 18px) left / 18px 100% no-repeat scroll,
+    linear-gradient(270deg, rgba(255, 114, 90, 0.28), transparent 18px) right / 18px 100% no-repeat scroll,
+    rgba(255, 247, 240, 0.03);
+  scrollbar-color: rgba(255, 114, 90, 0.55) rgba(255, 247, 240, 0.08);
 }
 .prose > table { display: block; overflow-x: auto; max-width: 100%; }
 .prose table { width: 100%; border-collapse: collapse; font-size: 15px; }
@@ -132,13 +139,85 @@ section { padding: clamp(72px, 10vw, 128px) 0; }
 @media (max-width: 740px) {
   .prose th, .prose td { min-width: 8.25rem; }
   .prose th:first-child, .prose td:first-child { min-width: 7rem; }
+  .table-scroll:has(.is-stackable) {
+    overflow: visible;
+    border: 0;
+    border-radius: 0;
+    background: none;
+  }
+  .prose table.is-stackable {
+    display: block;
+    width: 100%;
+  }
+  .prose table.is-stackable thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+  .prose table.is-stackable tbody {
+    display: grid;
+    gap: 10px;
+  }
+  .prose table.is-stackable tr {
+    display: grid;
+    gap: 8px;
+    padding: 14px 16px;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background: rgba(255, 247, 240, 0.04);
+  }
+  .prose table.is-stackable th,
+  .prose table.is-stackable td {
+    display: grid;
+    grid-template-columns: minmax(5.75rem, 34%) minmax(0, 1fr);
+    gap: 8px 12px;
+    align-items: start;
+    min-width: 0;
+    padding: 0;
+    border: 0;
+    white-space: normal;
+  }
+  .prose table.is-stackable td::before,
+  .prose table.is-stackable th::before {
+    content: attr(data-label);
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    line-height: 1.35;
+    padding-top: 0.2em;
+  }
+  .prose table.is-stackable .row-label {
+    grid-template-columns: 1fr;
+    color: var(--cream);
+    font-weight: 600;
+    font-size: 15px;
+    padding-bottom: 2px;
+  }
+  .prose table.is-stackable .row-label::before { content: none; }
 }
 .prose thead th {
   color: var(--cream); font-size: 12px; font-weight: 600;
   letter-spacing: 0.06em; text-transform: uppercase;
   background: rgba(255, 255, 255, 0.04);
+  white-space: nowrap;
 }
 .prose tbody tr:last-child td { border-bottom: 0; }
+@media (min-width: 901px) {
+  .wrap-read .table-scroll {
+    width: min(1040px, calc(100vw - 48px));
+    max-width: none;
+    margin-left: 50%;
+    transform: translateX(-50%);
+  }
+}
 
 .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.7s ease, transform 0.7s ease; }
 .reveal.in { opacity: 1; transform: none; }
@@ -172,9 +251,11 @@ section { padding: clamp(72px, 10vw, 128px) 0; }
   color: var(--cream); font: inherit; font-size: 16px;
 }
 .sc-gen input[type='number']:hover { border-color: rgba(255, 114, 90, 0.45); }
-.sc-gen label.sc-check { display: inline-flex; gap: 8px; align-items: center; font-size: 14px; color: var(--muted); cursor: pointer; }
+.sc-gen input[type='number']:focus-visible { outline: 2px solid var(--peach); outline-offset: 2px; border-color: var(--peach); }
+.sc-gen .pill:focus-visible { outline: 2px solid var(--peach); outline-offset: 2px; }
+.sc-gen label.sc-check { display: inline-flex; gap: 8px; align-items: flex-start; font-size: 14px; color: var(--muted); cursor: pointer; line-height: 1.4; }
 .sc-gen input[type='checkbox'] {
-  width: 16px; height: 16px; accent-color: var(--ember); flex: none;
+  width: 16px; height: 16px; accent-color: var(--ember); flex: none; margin-top: 2px;
 }
 .sc-gen-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px; }
 .sc-gen .btn-ghost { border: 1px solid var(--line); background: rgba(255, 255, 255, 0.08); color: var(--cream); }
@@ -212,6 +293,7 @@ section { padding: clamp(72px, 10vw, 128px) 0; }
   .prose h2 { font-size: 26px; }
   .sc-copy-text { max-height: none; overflow: visible; }
   .sc-gen-list li { grid-template-columns: 22px minmax(0, 1fr) auto; gap: 8px; font-size: 15px; }
+  .sc-gen-list .sc-role { display: inline-block; margin: 4px 0 0; }
   .sc-cta-card .btn { justify-self: stretch; width: 100%; }
   .sc-copy-bar .btn, .sc-gen-actions .btn { width: 100%; }
 }

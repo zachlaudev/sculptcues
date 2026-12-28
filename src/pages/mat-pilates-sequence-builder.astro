@@ -60,9 +60,9 @@ const copyText = [
           <tbody>
             {segments.map((segment) => (
               <tr>
-                <td>{segment.time}</td>
-                <td>{segment.name}<span>{segment.place}</span></td>
-                <td>{segment.movements}</td>
+                <td data-label="Minutes">{segment.time}</td>
+                <td data-label="Segment">{segment.name}<span>{segment.place}</span></td>
+                <td data-label="Example Movements">{segment.movements}</td>
               </tr>
             ))}
           </tbody>
@@ -116,5 +116,29 @@ const copyText = [
   caption.sr-only {
     position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
     overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+  }
+  @media (max-width: 740px) {
+    .plan-table-wrap { overflow: visible; }
+    table, tbody, tr, td { display: block; width: 100%; }
+    thead {
+      position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+      overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+    }
+    tbody { display: grid; gap: 10px; }
+    tr {
+      display: grid; gap: 8px; padding: 14px 16px;
+      border: 1px solid var(--line); border-radius: 16px;
+      background: rgba(255, 247, 240, 0.04);
+    }
+    td {
+      display: grid; grid-template-columns: minmax(5.75rem, 34%) minmax(0, 1fr);
+      gap: 8px 12px; padding: 0; border: 0;
+    }
+    td::before {
+      content: attr(data-label);
+      color: var(--muted); font-size: 11px; font-weight: 600;
+      letter-spacing: 0.06em; text-transform: uppercase; line-height: 1.35; padding-top: 0.2em;
+    }
+    td span { margin-top: 2px; }
   }
 </style>
