@@ -163,6 +163,12 @@ TOTAL: 46:05 (fade the last track at 45:00 for a 45-minute class)</pre>
   <p class="sc-copy-status" role="status" aria-live="polite"></p>
 </div>
 
+<div class="sc-cta-card">
+  <p><strong>Want to run this Flow from your wrist?</strong></p>
+  <p>Build Segments, time your Movements, and follow Cue Coach on iPhone and Apple Watch with Sculpt Cues.</p>
+  <a class="btn btn-primary" href="https://apps.apple.com/app/apple-store/id6831637468?pt=128746925&ct=site-blog-sculpt-class-playlist&mt=8" data-app-store>Get Sculpt Cues on the App Store</a>
+</div>
+
 The times in brackets are cumulative, so a glance at the clock tells you whether you're on track. If you're behind at the end of Core 2 (32:00), drop the burnout and go straight to the finisher.
 
 ## How to teach to this sculpt class playlist

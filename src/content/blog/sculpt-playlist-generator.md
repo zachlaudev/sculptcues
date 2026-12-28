@@ -47,6 +47,12 @@ Our free sculpt playlist generator builds a class playlist to the minute. Pick h
   <noscript><p class="sc-gen-status">The generator needs JavaScript. Our <a href="/blog/sculpt-class-playlist/">free 45-minute sculpt class playlist</a> is a ready-made alternative.</p></noscript>
 </div>
 
+<div class="sc-cta-card">
+  <p><strong>Got your playlist? Plan the Movements for each song.</strong></p>
+  <p>Pair every track with a Segment, layer your Movements into a Flow, and keep Cue Coach on your iPhone and Apple Watch.</p>
+  <a class="btn btn-primary" href="https://apps.apple.com/app/apple-store/id6831637468?pt=128746925&ct=site-blog-sculpt-playlist-generator&mt=8" data-app-store>Get Sculpt Cues on the App Store</a>
+</div>
+
 <script type="module" src="/tools/playlist-generator-ui.mjs"></script>
 <script src="/tools/copy-button.js" defer></script>
 
@@ -78,7 +84,7 @@ We don't make up songs or round off lengths. Every track in the generator comes 
 - [Pure Barre Classic - February 2026](https://open.spotify.com/playlist/5l0MBKcBXfbYp7TYNXF7kb) by Jenny Chapin
 - [Sculpt (HIIT Yoga)](https://open.spotify.com/playlist/5hIvx0tqcHOBLklhGGeQxd) by Gus Horner
 
-There are 147 songs in the pool. We sorted each song into warm-up, build, peak or cool-down using its tempo on [SongBPM](https://songbpm.com/), a free BPM finder, then moved a few upbeat tracks out of the cool-down by ear, so the sequence has a sensible arc. Treat those roles as a starting point: a song's feel matters as much as its BPM, so listen through before class and swap anything that doesn't suit your room.
+There are 231 songs in the pool, combining those three public playlists with seven real sculpt instructor playlists. We sorted each song into warm-up, build, peak or cool-down using its tempo on [SongBPM](https://songbpm.com/), a free BPM finder, then moved a few upbeat tracks out of the cool-down by ear, so the sequence has a sensible arc. Treat those roles as a starting point: a song's feel matters as much as its BPM, so listen through before class and swap anything that doesn't suit your room.
 
 ## Turn the sculpt playlist into a class plan
 

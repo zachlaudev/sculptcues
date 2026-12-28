@@ -32,7 +32,7 @@
     status = status && status.querySelector('[role="status"]');
     copyText(el.innerText || el.textContent).then(function (ok) {
       btn.textContent = ok ? 'Copied' : 'Select and copy';
-      if (status) status.textContent = ok ? 'Copied. Open Notes and paste.' : 'Copy did not work here. Press and hold the text to select it, then copy.';
+      if (status) status.textContent = ok ? 'Copied. Open Notes and paste — or pair each song with Movements in Sculpt Cues.' : 'Copy did not work here. Press and hold the text to select it, then copy.';
       setTimeout(function () { btn.textContent = label; }, 2000);
     });
   });

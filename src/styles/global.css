@@ -158,3 +158,13 @@ section { padding: clamp(72px, 10vw, 128px) 0; }
 .sc-gen-total span:last-child { font-variant-numeric: tabular-nums; }
 .prose th, .prose td { padding-right: 10px; }
 .prose th:last-child, .prose td:last-child { padding-right: 0; }
+.sc-cta-card {
+  border: 1px solid var(--line); border-radius: 22px; padding: 18px;
+  background: rgba(255, 247, 240, 0.05); display: grid; gap: 10px;
+}
+.sc-cta-card p { margin: 0; color: var(--muted); font-size: 16px; line-height: 1.5; }
+.sc-cta-card strong { color: var(--cream); font-weight: 600; }
+.sc-cta-card .btn { justify-self: start; padding: 11px 20px; font-size: 15px; margin-top: 4px; }
+@media (min-width: 640px) {
+  .sc-cta-card { padding: 22px 24px; }
+}
