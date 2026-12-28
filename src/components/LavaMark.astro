@@ -4,7 +4,7 @@
 ---
 <div class="mark">
   <div class="stage" aria-hidden="true">
-    <canvas class="glow" width="232" height="232"></canvas>
+    <canvas class="glow" width="328" height="328"></canvas>
     <canvas class="body" width="232" height="232"></canvas>
     <canvas class="hi" width="232" height="232"></canvas>
   </div>
@@ -20,6 +20,7 @@
     { radius: 22, ax: 30, ay: 56, fx: 0.53, fy: 0.29, phase: 5.2 },
   ];
   const size = 232;
+  const glowSize = 328;
   const root = document.querySelector('.mark .stage') as HTMLElement | null;
   const glow = document.querySelector('.mark .glow') as HTMLCanvasElement | null;
   const body = document.querySelector('.mark .body') as HTMLCanvasElement | null;
@@ -59,11 +60,11 @@
       for (let p = 3; p < data.length; p += 4) data[p] = data[p] >= 128 ? 255 : 0;
       inkCtx.putImageData(pixels, 0, 0);
 
-      gctx.clearRect(0, 0, size, size);
+      gctx.clearRect(0, 0, glowSize, glowSize);
       gctx.filter = 'blur(44px)';
       gctx.fillStyle = 'rgba(244, 70, 38, 0.3)';
       gctx.beginPath();
-      gctx.arc(c, c, 95, 0, Math.PI * 2);
+      gctx.arc(glowSize / 2, glowSize / 2, 95, 0, Math.PI * 2);
       gctx.fill();
       gctx.filter = 'none';
 
@@ -110,6 +111,7 @@
     transform-origin: center center;
   }
   .stage canvas { position: absolute; inset: 0; width: 232px; height: 232px; }
+  .stage canvas.glow { inset: -48px; width: 328px; height: 328px; }
   .name {
     margin-top: 12px;
     font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif;

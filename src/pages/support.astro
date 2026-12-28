@@ -16,8 +16,11 @@ import { SITE } from '../site';
 </Page>
 <style>
   details { border-radius: 18px; padding: 16px 20px; margin-top: 10px; }
-  summary { cursor: pointer; font-weight: 500; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
-  summary::after { content: '+'; color: var(--peach); font-size: 20px; line-height: 1; }
+  summary { cursor: pointer; font-weight: 500; list-style: none; display: flex; justify-content: space-between; gap: 12px; border-radius: 12px; }
+  summary:focus-visible { outline: 2px solid var(--peach); outline-offset: 3px; }
+  summary::-webkit-details-marker { display: none; }
+  summary::marker { content: ''; }
+  summary::after { content: '+'; color: var(--peach); font-size: 20px; line-height: 1; flex: none; }
   details[open] summary::after { content: '–'; }
   details p { margin-top: 10px; color: var(--muted); font-size: 16px; }
 </style>

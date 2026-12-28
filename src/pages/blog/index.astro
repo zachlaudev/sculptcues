@@ -24,7 +24,7 @@ const [lead, ...rest] = posts;
   <section class="wrap list">
     {posts.length === 0 && <p class="muted">No posts yet.</p>}
     {lead && (
-      <a class="lead card glass" href={`/blog/${lead.id}/`}>
+      <a class:list={['lead', 'card', 'glass', { 'lead-plain': !lead.data.image }]} href={`/blog/${lead.id}/`}>
         {lead.data.image && <img src={lead.data.image} alt={lead.data.imageAlt || lead.data.title} loading="lazy" />}
         <div>
           <p class="kicker">{fmt(lead.data.pubDate)}{lead.data.tags[0] && ` · ${lead.data.tags[0]}`}</p>
@@ -54,13 +54,19 @@ const [lead, ...rest] = posts;
   .card:hover { transform: translateY(-3px); border-color: rgba(255, 114, 90, 0.5); }
   .card h3 { margin: 10px 0 8px; }
   .lead { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: center; padding: 18px; margin-bottom: 16px; }
-  .lead:not(:has(img)) { grid-template-columns: 1fr; padding: 34px; }
+  .lead-plain { grid-template-columns: 1fr; padding: 32px 34px; }
+  .lead-plain .muted { max-width: 46em; }
   .lead img { border-radius: 16px; aspect-ratio: 4 / 3; object-fit: cover; width: 100%; }
   .lead h2 { margin: 12px 0 12px; font-size: clamp(28px, 3.6vw, 40px); }
   .read { display: inline-block; margin-top: 16px; font-weight: 500; }
   .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  @media (max-width: 1100px) {
+    .grid { grid-template-columns: repeat(2, 1fr); }
+  }
   @media (max-width: 900px) {
     .lead { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 640px) {
     .grid { grid-template-columns: 1fr; }
   }
 </style>
