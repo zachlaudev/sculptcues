@@ -1,115 +1,150 @@
 ---
-title: "What weights for a sculpt class? Dumbbells, bands and going without"
-description: "Sculpt class weights: how to choose a lighter and heavier pair, when to use bands or bodyweight, and how to cue load in a yoga sculpt or sculpt class."
+title: "Sculpt weights: 2 pairs for CorePower and a 45-minute plan"
+description: "Sculpt weights are usually two pairs of dumbbells: lighter for arms and heavier for legs. Plus CorePower advice and a 45-minute class plan."
 pubDate: 2026-12-01
-updatedDate: 2026-12-10
+updatedDate: 2026-12-30
 author: "The Sculpt Cues Team"
 tags: ["Class planning", "Teaching craft"]
 faq:
   - q: "What weights should I use in a sculpt class?"
-    a: "There is no single correct pair. The go-to setup is two sets of dumbbells: a lighter pair for smaller muscles and for the warm-up, and a slightly heavier pair for larger muscle groups. Choose a load you can control for the whole Movement, with the last few reps challenging but not sloppy."
+    a: "Pick up two pairs of dumbbells: a lighter pair for the warm-up and arms, and a heavier pair for larger muscle groups such as the legs and back. The last few reps should feel challenging while you still control the Movement."
   - q: "Does yoga sculpt use weights?"
-    a: "Usually, yes: yoga sculpt is yoga-based movement with added hand weights, and often some cardio. Weights are typically optional, and you can take the class without them."
+    a: "Usually, yes. Yoga sculpt adds hand weights to yoga postures, often with cardio and core work. CorePower says weights are always optional in its Yoga Sculpt class."
   - q: "Can I do a sculpt class with no equipment?"
-    a: "Yes. Many classes treat weights as optional. Bodyweight and a loop band can load squats, hinges, glute work and core. Putting the dumbbells down is a valid option, not a lesser one."
+    a: "Yes. Squats, lunges, hinges, glute bridges and planks all work with bodyweight. Slowing down the lowering phase or adding a pause at the bottom makes the same Movement harder."
   - q: "Is yoga sculpt considered weight training?"
-    a: "It is resistance work: you are adding load to a movement. In most rooms it is high-rep, light-to-medium endurance work, not a heavy lifting session. CorePower describes Yoga Sculpt as similar to weight training and suggests leaving recovery days between classes."
+    a: "Yoga sculpt uses resistance, usually light weights for high repetitions, so it feels more like muscular endurance work than a heavy lifting session. CorePower describes Yoga Sculpt as similar to weight training and advises leaving time for recovery between classes."
   - q: "What equipment do I need for a sculpt class?"
-    a: "For most mat and yoga sculpt classes, a mat, a light pair of dumbbells and water are enough. A slightly heavier pair, a loop band and a towel are useful too. Check the class description for ankle weights, gliders or a small ball."
+    a: "For most mat and yoga sculpt classes, a mat, a light pair of dumbbells and water are enough. A heavier pair and a loop band are useful too. If you're teaching, list ankle weights, a small ball or anything else unusual in the class description."
 draft: false
 ---
 
-There is no single right dumbbell for a sculpt class. The load depends on the Movement, the tempo, the length of the song and the person holding the weight. A pair that feels honest in a squat can be too much for a lateral raise. A pair that feels easy for the first eight counts can feel very different by the end of the track.
+Sculpt weights are usually hand dumbbells, and we'd pick up two pairs: a lighter pair for the warm-up and arms, and a heavier pair for legs and rows. If it's your first class, choose weights you can lift for eight controlled reps without swinging or shrugging.
 
-The go-to setup is simple: two pairs. A lighter set for the warm-up, overhead work and smaller muscles, and a slightly heavier set for larger muscle groups. Weights are often optional. If you teach, say that out loud. If you are taking the class, start lighter than your ego suggests.
+Dumbbells are often optional. If you're teaching, say so before the music starts.
 
-## What sculpt class weights usually means
+## What weights does CorePower Yoga Sculpt use?
 
-In the classes we write about, sculpt is low-impact strength work taught to music: bodyweight, light dumbbells, loop bands or a ball, moved to the beat. [Equinox describes Body Sculpt](https://www.equinox.com/groupfitness/body-sculpt-class) as an endurance-based, low-impact workout that uses high reps and light-to-medium weights, often with bands or gliding discs as well.
+CorePower suggests two sets of hand weights for Yoga Sculpt, and we use the same setup. In [CorePower's Yoga Sculpt guide](https://www.corepoweryoga.com/blog/yoga-practice/yoga-sculpt-what-is-it-and-am-i-ready), Joseph Ortega writes that the warm-up is done with the lighter set, and the heavier set is for larger muscle groups. The same guide says weights are always optional.
 
-That is a different job from a heavy strength session. You are usually working for most of a song, not for five slow reps. The weight has to stay clean for the whole Movement, at the tempo you planned. Our [guide to what a sculpt class is](/blog/what-is-a-sculpt-class/) covers the formats and the usual kit; this post is about choosing the load.
+A single Movement can last most of a song, so you're choosing a weight you can hold through dozens of reps. For an overview of the other formats, see [what a sculpt class is](/blog/what-is-a-sculpt-class/).
 
-Yoga sculpt uses weights in the same spirit, with a yoga base. [CorePower's Yoga Sculpt guide](https://www.corepoweryoga.com/blog/yoga-practice/yoga-sculpt-what-is-it-and-am-i-ready) describes the class as familiar yoga postures with hand weights, plus cardio bursts and core work. The equipment question is the same: what can you control, and when should you put it down?
-
-## The two-pair setup
-
-CorePower's advice for Yoga Sculpt is the one we use in the room: [use two sets of weights](https://www.corepoweryoga.com/blog/yoga-practice/yoga-sculpt-what-is-it-and-am-i-ready) — a lighter set and a heavier set — and treat the weights as optional. Warm up with the lighter pair, especially through a flowing sequence. When you work larger muscle groups, consider the heavier pair.
-
-We would add one practical point: "heavier" is relative to the Movement, not a badge. Use the lighter pair for:
-
-- The [warm-up](/blog/sculpt-class-warm-up/), where the job is rehearsal, not load
-- Overhead presses, lateral raises and anything that asks the shoulders to stay quiet for a long set
-- Fast or pulse work, where the tempo already adds demand
-
-Reach for the heavier pair, if form allows, for:
-
-- Squats, hinges and lunges
-- Rows and other pulling work
-- Glute bridges and heavier lower-body work on the mat
-
-If you only have one pair, choose the load that keeps the smallest muscle group honest. You can always add a pause, a pulse or a longer lever. You cannot un-shrug a shoulder mid-song.
-
-## How to know the load is right
-
-[ACE's strength-training advice for beginners](https://www.acefitness.org/resources/pros/expert-articles/5047/strength-training-workout-for-beginners/) is to start with a relatively light weight so you can establish stability, then let the last few repetitions be challenging. In a later programme, [ACE puts a simple test on it](https://www.acefitness.org/resources/everyone/blog/6592/ace-s-kick-start-workout-phase-iii/): if the target is 15 repetitions and you can only do 12, the weight is too heavy; if you can complete 20, it is too light.
-
-A sculpt Segment is often timed to a song rather than a tidy set of 15. The test still holds. If you cannot keep the shape for the whole Movement, the weight is too heavy. If the last eight counts feel the same as the first eight, the weight may be too light — or the Movement needs a harder option, not just a bigger dumbbell.
-
-NASM's beginner-programming guidance puts the order the right way around: [movement quality before load](https://www.nasm.org/resource-center/blog/training/strength-training-routines-beginners/). If the knees cave, the ribs flare, the shoulders creep up, or the tempo falls apart, put the weight down and [fix the cue](/blog/how-to-cue-a-squat-lunge-bridge-plank/) first.
-
-| Movement type | Start with | Put it down or go lighter if |
+| Movement | Lighter or heavier pair | Typical example |
 |---|---|---|
-| Warm-up, flow, pulses | The lighter pair, or bodyweight | The Movement stops looking like the main-class version |
-| Shoulders and arms (raises, overhead, long biceps work) | The lighter pair | You shrug, flare the ribs, or swing the weight |
-| Squats, lunges, hinges, rows | The heavier pair, if you can control it | Depth, heel contact or a straight back disappears before the song ends |
-| Glute work and side-lying work | Heavier pair or a loop band | The back takes over, or the hips roll |
-| Core and planks | Usually bodyweight; add load only if the shape stays | The hips sag or pike, or you hold your breath |
+| Front and lateral raises | Lighter | 8 full raises, then 8 small pulses |
+| Overhead press | Lighter | 8 presses, lowering for 2 counts |
+| Biceps curls and triceps extensions | Lighter | 8 curls, 8 overhead triceps extensions |
+| Bent-over rows | Heavier | 16 rows, or 8 on each side |
+| Squats and lunges | Heavier | 8 squats, each with a 2-count pause |
+| Glute bridge | Heavier, or a loop band | 16 bridges with the dumbbell held on the hips |
+| Core and planks | Usually no dumbbells | 30-second forearm plank, or knees down |
 
-We are not going to publish a single kg or lb chart. A 2 kg pair can be plenty for a long lateral raise, and too light for a squat, in the same class, for the same person. Studios in the US, UK, Australia and Singapore also stock slightly different increments. Cue the test, not a number.
+These counts are our own starting examples for a class plan. In the US, UK, Australia and Singapore, studios stock different dumbbell sizes and label them in lb or kg, so teach people how to choose instead of calling out one number for the whole room.
 
-## Bands, ankle weights and no equipment
+## How to choose sculpt weights as a beginner
 
-A sculpt class with no equipment is still a sculpt class. Bodyweight can load a squat, a lunge, a hinge, a push-up and a plank. A [loop band is a strong option](https://www.acefitness.org/resources/pros/expert-articles/6315/8-hip-strengthening-exercises-using-the-versa-loop/) for lower-body work: ACE's Elizabeth Kovar uses a circular band for banded squats, lateral walks, clamshells and side-lying hip work. Keep tension on the band, and do not let the knees collapse inward.
+Pick the lightest pair you'd consider using, try eight reps, and decide from there. Riana Rohmann, writing for ACE in [Strength Training Workout for Beginners](https://www.acefitness.org/resources/pros/expert-articles/5047/strength-training-workout-for-beginners/), advises first-timers to choose a relatively light weight to establish stability and baseline strength. She suggests doing 10 to 15 repetitions with a light weight, then increasing it for the second and third sets if you feel stable and comfortable.
 
-Ankle weights and a small ball show up in some rooms, especially barre-influenced classes. They change the lever and the feel, so only plan them if you have actually built the Segment around them. If they are optional extras in a cupboard, say so in the [class description](/blog/how-to-write-a-sculpt-class-description/).
+Picture a Tuesday 6 am class with four first-timers standing at the dumbbell rack. Everyone behind them is waiting, and they tend to copy whoever is holding the heaviest pair. Give them a test before you start the [warm-up](/blog/sculpt-class-warm-up/):
 
-When you are planning the Flow, write the option into the Movement, not as an afterthought at the front of the room. "Weights down, same tempo" should be as clear as the heavier option. For planning a room of first-timers, see our guide to [yoga sculpt for beginners](/blog/yoga-sculpt-for-beginners/).
+> "Take your light pair and lift both arms out to the side for four reps. If your shoulders are creeping up to your ears, go down a size. If that felt easy, keep this pair for now. We'll try a heavier one when we get to legs."
 
-## How to cue the load
+ACE's [Kick Start Workout: Phase III](https://www.acefitness.org/resources/everyone/blog/6592/ace-s-kick-start-workout-phase-iii/) gives another way to judge it: for a target of 15 repetitions, completing only 12 means the weight is too heavy, and completing 20 means it's too light.
 
-Tell people before the downbeat, not after they have already picked up the wrong pair.
+Sculpt Segments usually follow a song, so we adapt that test to the music. If someone loses control halfway through a Movement, they're too heavy. If the last eight counts look exactly like the first eight, they can slow down, add a pulse, or move up a size on the next Movement.
 
-A simple pattern:
+| What you see in the room | What it often means | What to say |
+|---|---|---|
+| Shoulders shrug on lateral raises | The weight is too heavy for the arms | "Drop the weights, lower your shoulders, and try the lighter pair." |
+| Torso swings during biceps curls | The person is using momentum | "Keep your elbows by your ribs. Lighter pair if you need to swing." |
+| Knees drift inward or heels lift in squats | The squat needs more control | "Put the dumbbells down. Knees follow your toes, heels stay down." |
+| Last eight counts are still very easy | The person can take on more | "Add a two-count pause at the bottom, or pick up the heavier pair next time." |
+| Person stops breathing or winces | They need to stop and reset | "Set the weights down and rest. Join us again when you're ready." |
 
-- Name the Movement and the pair: "Heavier weights for these squats. If the last set of eight gets sloppy, switch to the lighter pair and keep the depth."
-- Give the way out: "Weights are optional. Bodyweight, same counts."
-- Watch the first phrase. If half the room is shrugging, cue the lighter pair for everyone on the next Movement, then offer the heavier pair back later.
+## A 45-minute sculpt class plan with weights
 
-In a heated room, start lighter still. Heat is a room condition, not a reason to prove something with a bigger dumbbell, as we set out in [hot sculpt vs hot Pilates](/blog/hot-sculpt-vs-hot-pilates/). CorePower's first-class advice for Yoga Sculpt is to take it slow while you adapt to the heat, and to rest when you need to. That travels well to any sculpt format.
+We'd group Movements by the pair they use, so people change dumbbells only a few times during the class. Constant swapping costs time, and on a crowded floor people end up holding their neighbour's dumbbells.
 
-## Plan the load with the Flow
+This plan takes about 45 minutes. Each working Segment is roughly one or two songs, and you can shorten or repeat a round to fit your music.
 
-The weight is part of the plan, not a last-minute grab from the rack. When you [build a 45-minute sculpt class](/blog/how-to-plan-a-sculpt-class/), decide which Segments use the lighter pair, which can take the heavier pair, and which stay at bodyweight or a band. Movements sit inside Segments, and those Segments build the Flow.
+| Time | Segment | Equipment | Movements and counts |
+|---|---|---|---|
+| 0–5 min | Warm-up | Bodyweight, then lighter pair | 8 bodyweight squats, 8 marching steps each side, 8 arm circles each direction, 8 light front raises |
+| 5–13 min | Lower body | Heavier pair | 8 squats, 8 reverse lunges each side, 8 hinges; repeat |
+| 13–20 min | Arms and shoulders | Lighter pair | 8 biceps curls, 8 overhead presses, 8 lateral raises, 8 pulses; repeat |
+| 20–27 min | Back and arms | Heavier pair for rows, lighter for triceps | 16 bent-over rows; switch and do 8 triceps kickbacks each side; repeat as time allows |
+| 27–34 min | Glutes on the mat | Heavier pair or loop band | 16 glute bridges, 8 pulses at the top; 8 side-lying leg lifts each side |
+| 34–40 min | Core and plank | No dumbbells | 6 rounds of 30 seconds plank and 30 seconds rest or seated core work |
+| 40–45 min | Cool-down | None | Stretch hips, chest and back |
 
-If you plan in Sculpt Cues, that is easier to see in advance. Each Segment can sit under one song, the Intensity Chart scores the work across seven body parts so you notice when shoulders or glutes are doing too much, and you can add your own equipment variations as custom Movements. Cue Coach can read the BPM of whatever is playing in the room, and on Apple Watch the same Flow shows the current Segment and what comes next.
+There's one mid-Segment swap in the back and arms song. We'd still keep the triceps work there because the room is already hinged forward, but you could move it to the earlier arms Segment if you want even fewer changes. Write the swap into your plan either way. Our [45-minute sculpt class template](/blog/how-to-plan-a-sculpt-class/) has more on ordering the Segments.
+
+## Yoga sculpt with no weights: one pair, bands and ankle weights
+
+You can teach the whole class without dumbbells. Bodyweight covers squats, lunges, hinges, glute bridges and planks; for rows, squeeze the shoulder blades together while pulling the elbows back with empty hands.
+
+**If you only have one pair:** choose a weight that works for the smallest Movement, usually the lateral raise. Then make the leg work harder with tempo. Try squats that take four counts to lower and two to stand, for eight reps.
+
+**If a loop band is available:** use it for lower-body work. ACE's Elizabeth Kovar uses a Versa Loop placed just above the knee for [monster walks, squats with standing abduction and clamshells](https://www.acefitness.org/resources/pros/expert-articles/6315/8-hip-strengthening-exercises-using-the-versa-loop/). Cue eight side steps in each direction: "Keep your knees a little bent and keep pushing out against the band."
+
+**If you're considering ankle weights:** put them on before the floor work and leave them on for the whole floor section. Fastening ankle weights while 20 people wait is a slow way to lose a chorus. Start without ankle weights for the first eight glute lifts on each side, then offer them to people who are keeping their hips still.
+
+| With two pairs | With one pair | With no dumbbells |
+|---|---|---|
+| Heavy-pair squats, 8 reps | Single pair, 4 counts down and 2 up | Bodyweight squat, 8 pulses at a comfortable depth |
+| Light-pair lateral raises, 8 reps | Single pair, smaller range or 4 reps then rest | Empty hands, hold arms at shoulder height for 8 counts |
+| Heavy-pair glute bridges, 16 reps | Single pair held on the hips | Loop band above the knees, or bodyweight with a 3-count hold |
+
+## Hot sculpt weights
+
+In a hot sculpt class, we'd start first-timers on the lighter pair and let them decide after the warm-up whether to go heavier. CorePower's guide tells first-time Yoga Sculpt students to take it slow to adapt to the heat, rest when needed, and bring extra water and a towel.
+
+Sweaty hands make dumbbells harder to hold. Around minute 20, when the room is properly warm, give people a moment between songs to dry their hands: "Weights down, grab your towel. Four breaths, then we'll pick up the heavier pair." Keep the dumbbells at the bottom corners of the mat so nobody puts a hand or knee on one during a transition to the floor. More first-timer options are in [yoga sculpt for beginners](/blog/yoga-sculpt-for-beginners/).
+
+## How to cue sculpt class weights
+
+Name the dumbbells before the previous Movement ends, while people can still set them down safely. A cue that comes after the first beat means half the room starts with the wrong pair.
+
+> "Two more rows. Set the heavy pair at the bottom of your mat. Next song is arms, so pick up the light pair, or use empty hands."
+
+> "Hinge forward. We're doing eight rows, two counts up and two counts down. Pull your elbows towards your back pockets."
+
+> "Last eight pulses. If your form has changed, put the weights down and finish with me."
+
+If lots of people are swinging during the first eight counts, offer the lighter pair to the whole room for the next Movement. You can offer the heavier pair again later. Cueing corrections for the foundation Movements are in [how to cue a squat, lunge, glute bridge and plank](/blog/how-to-cue-a-squat-lunge-bridge-plank/).
+
+## When to move up to heavier sculpt weights
+
+Move up one size when someone can finish the full Movement, including the final pulses, with the same control they had at the start. We'd change the weight for one Movement at a time. Legs may be ready for a heavier pair weeks before the shoulders are.
+
+Another option is to keep the dumbbells and change the timing. Add a two-count pause, slow the lowering phase to three or four counts, or finish with eight pulses. Change one thing per class so you can see what caused the difference.
+
+In the Sculpt Cues class planner, add the equipment and the swap cue to each Segment's notes, for example "Heavy pair for rows; switch to light pair for triceps". Movements sit within Segments, and Segments build a Flow. The Intensity Chart shows how the class works seven body parts, which helps you spot a class that keeps returning to the shoulders. On Apple Watch, the same notes appear with the current Segment while you teach.
+
+## Before the music starts: equipment checklist
+
+- [ ] Check which dumbbell sizes the studio has, and whether they're labelled in lb or kg.
+- [ ] Count bands, ankle weights and balls if the plan uses them.
+- [ ] Write the pair, or the no-weight option, next to every Segment.
+- [ ] Mark the moments where people swap weights and cut any swap you don't need.
+- [ ] Show the room where to leave unused dumbbells, clear of hands and feet.
+- [ ] Say which equipment is optional before the first song.
 
 ## Sculpt class weights: quick answers
 
-**What weights should I use in a sculpt class?** Two pairs if you can: lighter for the warm-up and smaller muscles, heavier for larger muscle groups, with the last few reps challenging and the shape intact.
+**What weights should I use in a sculpt class?** Two pairs if you can: lighter for the warm-up and arms, heavier for legs and rows, with the last few reps challenging and your form intact.
 
-**Does yoga sculpt use weights?** Usually, yes, as added hand weights on yoga-based movement. They are typically optional.
+**Does yoga sculpt use weights?** Usually, yes. They're hand weights added to yoga postures, and CorePower says they're optional in its Yoga Sculpt class.
 
-**Can I do sculpt or yoga sculpt without weights?** Yes. Bodyweight and a loop band are enough to teach a full class.
+**Can I do sculpt or yoga sculpt without weights?** Yes. Use bodyweight, slow down the lowering phase, or add a loop band.
 
-**Is yoga sculpt weight training?** It is resistance work, usually at a high-rep, light-to-medium load, not a heavy lifting session.
+**Is yoga sculpt weight training?** It uses resistance, usually light weights for high repetitions. It's closer to muscular endurance work than heavy lifting.
 
-## Further inspiration
+## Resources
 
-- [Yoga Sculpt: What Is It and Am I Ready?](https://www.corepoweryoga.com/blog/yoga-practice/yoga-sculpt-what-is-it-and-am-i-ready), CorePower Yoga, Joseph Ortega, 21 January 2016, including the two-set weight advice, the note that weights are optional, and first-class guidance in a heated room.
-- [Equinox, Sculpt class descriptions and FAQ](https://www.equinox.com/groupfitness/body-sculpt-class), including Body Sculpt as high-rep, light-to-medium weight, low-impact endurance work.
-- [Strength Training Workout for Beginners](https://www.acefitness.org/resources/pros/expert-articles/5047/strength-training-workout-for-beginners/), ACE, on starting relatively light to establish stability and letting the last few repetitions be challenging.
-- [ACE's Kick Start Workout: Phase III](https://www.acefitness.org/resources/everyone/blog/6592/ace-s-kick-start-workout-phase-iii/), American Council on Exercise, 10 January 2023, including the 12 / 15 / 20 repetition test for whether a weight is too heavy or too light.
-- [Strength Training Routines for Beginners](https://www.nasm.org/resource-center/blog/training/strength-training-routines-beginners/), NASM, Heather Hamilton, on building movement quality before load.
-- [8 Hip-strengthening Exercises Using the Versa Loop](https://www.acefitness.org/resources/pros/expert-articles/6315/8-hip-strengthening-exercises-using-the-versa-loop/), ACE, Elizabeth Kovar, 1 March 2017, for loop-band lower-body work when dumbbells are not the right tool.
+- [Yoga Sculpt: What Is It and Am I Ready?](https://www.corepoweryoga.com/blog/yoga-practice/yoga-sculpt-what-is-it-and-am-i-ready), Joseph Ortega, CorePower Yoga, 21 January 2016. The two-set approach, optional weights and advice for a first heated class.
+- [Strength Training Workout for Beginners](https://www.acefitness.org/resources/pros/expert-articles/5047/strength-training-workout-for-beginners/), Riana Rohmann, ACE. Starting with a light weight and increasing it once you're stable.
+- [ACE's Kick Start Workout: Phase III](https://www.acefitness.org/resources/everyone/blog/6592/ace-s-kick-start-workout-phase-iii/), American Council on Exercise, 10 January 2023. The 12, 15 and 20 repetition test for selecting resistance.
+- [8 Hip-strengthening Exercises Using the Versa Loop](https://www.acefitness.org/resources/pros/expert-articles/6315/8-hip-strengthening-exercises-using-the-versa-loop/), Elizabeth Kovar, ACE, 1 March 2017. Loop-band exercises for the hips and legs.
 
 Once the load is planned, <a href="https://apps.apple.com/app/apple-store/id6831637468?pt=128746925&ct=site-blog-sculpt-class-weights&mt=8" data-app-store>Sculpt Cues is on the App Store</a> if you want to build the Flow on your phone, see the balance as you go, and cue to the beat in the room, including from Apple Watch.
