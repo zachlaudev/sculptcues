@@ -15,12 +15,12 @@ const { variant = 'home' } = Astro.props;
       {variant === 'home' ? (
         <>
           <h2>See the Movement. Cue it your way.</h2>
-          <p class="lede">Version 1.3 is on the App Store. Every Movement now has a posed figurine, Cue Coach takes your own two words, and Apple Watch can teach one Movement at a time.</p>
+          <p class="lede">Every Movement has a posed figurine, Cue Coach takes your own two words, and Apple Watch can teach one Movement at a time. Cue Coach can also identify a nearby song with Shazam.</p>
         </>
       ) : (
         <>
           <h2>What 1.3 adds to Cue Coach.</h2>
-          <p class="lede">Set the words you actually say, and let the beat lock land sooner when the song changes.</p>
+          <p class="lede">Set the words you actually say, let the beat lock land sooner, and identify a song you hear nearby.</p>
         </>
       )}
     </div>
@@ -71,6 +71,18 @@ const { variant = 'home' } = Astro.props;
             <p>Keep Up–Down, In–Out or Left–Right, or set a pair of your own. Cue Coach finds a new song’s beat faster and holds steady through breakdowns.</p>
           </div>
         </article>
+        <article class="feature reveal">
+          <AppShot
+            name="cue-coach-song-open"
+            alt="Cue Coach song menu with Identify Again, Listen on Apple Music, Find on Spotify and Dismiss"
+            lazy
+          />
+          <div>
+            <p class="kicker">Song ID</p>
+            <h3>Name the song, then open it.</h3>
+            <p>Identify a nearby song with Shazam and see its BPM. Listen on Apple Music opens the song in Apple Music. Find on Spotify finds it on Spotify. It does not stream music, control playback or link a music account.</p>
+          </div>
+        </article>
         <WatchModes />
       </div>
     ) : (
@@ -87,6 +99,18 @@ const { variant = 'home' } = Astro.props;
             <p>Keep Up–Down, In–Out or Left–Right, or set a pair of your own in Cue Coach. The circle still pulses at half, single or double time.</p>
           </div>
         </article>
+        <article class="feature flip reveal">
+          <AppShot
+            name="cue-coach-song-open"
+            alt="Cue Coach song menu with Identify Again, Listen on Apple Music, Find on Spotify and Dismiss"
+            lazy
+          />
+          <div>
+            <p class="kicker">Song ID</p>
+            <h3>Identify a song with Shazam.</h3>
+            <p>Tap Name song and Cue Coach listens to the track playing nearby. After it identifies the song and its BPM, Listen on Apple Music opens the song in Apple Music, and Find on Spotify finds it on Spotify. Useful when you take someone else’s class, or hear a track while you are out. It does not stream music, control playback or link a music account.</p>
+          </div>
+        </article>
         <div class="cue-notes">
           <article class="card glass reveal">
             <p class="kicker">Faster lock</p>
@@ -96,7 +120,7 @@ const { variant = 'home' } = Astro.props;
           <article class="card glass reveal">
             <p class="kicker">Still private</p>
             <h3>The room stays in the room.</h3>
-            <p>Cue Coach listens through the microphone. We don’t record, save or upload the audio. There is still no link to a music account.</p>
+            <p>Cue Coach listens through the microphone for the beat. We don’t record, save or upload that audio. There is still no link to a music account.</p>
           </article>
         </div>
       </div>

@@ -96,7 +96,7 @@ A song list is half the plan. The next step is deciding which Movements go with 
 
 If you want a finished example, our [free 45-minute sculpt class playlist](/blog/sculpt-class-playlist/) does exactly this: 14 songs, each with a segment, a cumulative time and four Movements, ready to paste into Notes.
 
-You can also take the generated list into Sculpt Cues. Each song becomes a Segment, you add the Movements that sit within it, and the Segments build your Flow. Cue Coach can pick up the beat of the song playing in the room and pulse your cues at half, single or double time.
+You can also take the generated list into Sculpt Cues. Each song becomes a Segment, you add the Movements that sit within it, and the Segments build your Flow. Cue Coach can pick up the beat of the song playing in the room and pulse your cues at half, single or double time. If you hear a song while you are out, identify it with Shazam, then open the song in Apple Music or find it on Spotify.
 
 ## Sculpt playlist generator: quick answers
 
