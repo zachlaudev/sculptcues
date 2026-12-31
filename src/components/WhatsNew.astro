@@ -1,6 +1,7 @@
 ---
 import AppShot from './AppShot.astro';
 import FigurineViewer from './FigurineViewer.astro';
+import WatchModes from './WatchModes.astro';
 
 interface Props {
   variant?: 'home' | 'cue';
@@ -70,11 +71,7 @@ const { variant = 'home' } = Astro.props;
             <p>Keep Up–Down, In–Out or Left–Right, or set a pair of your own. Cue Coach finds a new song’s beat faster and holds steady through breakdowns.</p>
           </div>
         </article>
-        <article class="card glass watch reveal">
-          <p class="kicker">Apple Watch</p>
-          <h3>Icons mode, one Movement at a time.</h3>
-          <p>Teach from the wrist with a big figurine. Swipe or turn the Digital Crown to move on. The Segment list, timer and notes are still there.</p>
-        </article>
+        <WatchModes />
       </div>
     ) : (
       <div class="cue-grid">
