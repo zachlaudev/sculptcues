@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import Phone from '../components/Phone.astro';
 import CueCoach from '../components/CueCoach.astro';
 import WhatsNew from '../components/WhatsNew.astro';
+import AppShot from '../components/AppShot.astro';
 import AppStoreButton from '../components/AppStoreButton.astro';
 import { homeFaqs } from '../data/homeFaq';
 import { getPosts } from '../lib/posts';
@@ -50,7 +51,7 @@ const fmt = (d: Date) => d.toLocaleDateString('en-GB', { day: 'numeric', month: 
       <div class="hero-fan reveal" aria-label="Sculpt Cues on iPhone">
         <Phone shot class="fan a"><img src="/img/hero-teach.webp" alt="Arms and Core class, movement names by segment" width="414" height="900" /></Phone>
         <Phone shot class="fan b"><img src="/img/hero-intensity.webp" alt="Intensity chart for the Arms and Core flow" width="414" height="900" /></Phone>
-        <Phone shot class="fan c"><img src="/img/hero-library.webp" alt="Library: 280+ movements in body-area folders" width="414" height="900" /></Phone>
+        <Phone shot class="fan c"><img src="/img/app/library-icons-804.webp" alt="Library list with a posed figurine beside each Movement" width="804" height="1748" /></Phone>
       </div>
     </div>
   </section>
@@ -135,6 +136,13 @@ const fmt = (d: Date) => d.toLocaleDateString('en-GB', { day: 'numeric', month: 
         <p class="lede">Sculpt Movements are complex and always evolving - we help keep track of what's out there and sort them for easy browsing. Each built-in Movement has a posed figurine, and View in 3D lets you turn it to check the shape from every side.</p>
         <p class="lib-extra"><span class="pill">Customisable</span></p>
         <p class="accent lib-note">Can't find something you just saw online? Add in your custom Movements</p>
+      </div>
+      <div class="lib-shot reveal">
+        <AppShot
+          name="library-icons"
+          alt="Sculpt Cues Library list with a posed figurine beside each Movement"
+          lazy
+        />
       </div>
       <div class="folders">
         {folders.map((f) => (
@@ -292,6 +300,7 @@ const fmt = (d: Date) => d.toLocaleDateString('en-GB', { day: 'numeric', month: 
   .hero-fan :global(.fan.c) { left: 27%; top: 0; width: 48%; z-index: 2; }
   .lib-extra { margin-top: 18px; }
   .lib-note { margin-top: 12px; font-weight: 500; }
+  .lib-shot { display: flex; justify-content: center; margin: 8px 0 28px; }
 
   /* Stats */
   .stats { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
