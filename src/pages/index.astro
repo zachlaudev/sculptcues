@@ -4,6 +4,7 @@ import Phone from '../components/Phone.astro';
 import CueCoach from '../components/CueCoach.astro';
 import WhatsNew from '../components/WhatsNew.astro';
 import AppShot from '../components/AppShot.astro';
+import FigurineStrip from '../components/FigurineStrip.astro';
 import AppStoreButton from '../components/AppStoreButton.astro';
 import { homeFaqs } from '../data/homeFaq';
 import { getPosts } from '../lib/posts';
@@ -143,6 +144,9 @@ const fmt = (d: Date) => d.toLocaleDateString('en-GB', { day: 'numeric', month: 
           alt="Sculpt Cues Library list with a posed figurine beside each Movement"
           lazy
         />
+      </div>
+      <div class="reveal">
+        <FigurineStrip />
       </div>
       <div class="folders">
         {folders.map((f) => (
