@@ -2,6 +2,7 @@
 import AppShot from './AppShot.astro';
 import FigurineViewer from './FigurineViewer.astro';
 import WatchModes from './WatchModes.astro';
+import SongIdentify from './SongIdentify.astro';
 
 interface Props {
   variant?: 'home' | 'cue';
@@ -71,16 +72,17 @@ const { variant = 'home' } = Astro.props;
             <p>Keep Up–Down, In–Out or Left–Right, or set a pair of your own. Cue Coach finds a new song’s beat faster and holds steady through breakdowns.</p>
           </div>
         </article>
-        <article class="feature reveal">
+        <SongIdentify />
+        <article class="feature reveal secondary-shot">
           <AppShot
             name="cue-coach-song-open"
             alt="Cue Coach song menu with Identify Again, Listen on Apple Music, Find on Spotify and Dismiss"
             lazy
           />
           <div>
-            <p class="kicker">Song ID</p>
-            <h3>Name the song, then open it.</h3>
-            <p>Identify a nearby song with Shazam and see its BPM. Listen on Apple Music opens the song in Apple Music. Find on Spotify finds it on Spotify. It does not stream music, control playback or link a music account.</p>
+            <p class="kicker">In the app</p>
+            <h3>The song menu, after it matches.</h3>
+            <p>Identify Again listens once more. Listen on Apple Music opens the song in Apple Music. Find on Spotify finds it on Spotify. Dismiss closes the menu.</p>
           </div>
         </article>
         <WatchModes />
@@ -99,16 +101,17 @@ const { variant = 'home' } = Astro.props;
             <p>Keep Up–Down, In–Out or Left–Right, or set a pair of your own in Cue Coach. The circle still pulses at half, single or double time.</p>
           </div>
         </article>
-        <article class="feature flip reveal">
+        <SongIdentify />
+        <article class="feature reveal secondary-shot">
           <AppShot
             name="cue-coach-song-open"
             alt="Cue Coach song menu with Identify Again, Listen on Apple Music, Find on Spotify and Dismiss"
             lazy
           />
           <div>
-            <p class="kicker">Song ID</p>
-            <h3>Identify a song with Shazam.</h3>
-            <p>Tap Name song and Cue Coach listens to the track playing nearby. After it identifies the song and its BPM, Listen on Apple Music opens the song in Apple Music, and Find on Spotify finds it on Spotify. Useful when you take someone else’s class, or hear a track while you are out. It does not stream music, control playback or link a music account.</p>
+            <p class="kicker">In the app</p>
+            <h3>The song menu, after it matches.</h3>
+            <p>Tap Name song to listen. Identify Again listens once more. Listen on Apple Music opens the song in Apple Music. Find on Spotify finds it on Spotify.</p>
           </div>
         </article>
         <div class="cue-notes">
@@ -149,6 +152,7 @@ const { variant = 'home' } = Astro.props;
   }
   .feature.flip { grid-template-columns: minmax(0, 1fr) minmax(0, 320px); }
   .feature.viewer { grid-template-columns: minmax(0, 420px) minmax(0, 1fr); }
+  .secondary-shot { margin-top: 8px; }
   .feature.flip :global(.app-shot) { order: 2; }
   .feature h3, .card h3, .watch h3 { margin: 10px 0 10px; font-size: clamp(22px, 2.2vw, 28px); }
   .feature p:last-child, .card p:last-child, .watch p:last-child { color: var(--muted); }
