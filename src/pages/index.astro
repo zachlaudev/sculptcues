@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Phone from '../components/Phone.astro';
 import CueCoach from '../components/CueCoach.astro';
+import WhatsNew from '../components/WhatsNew.astro';
 import AppStoreButton from '../components/AppStoreButton.astro';
 import { homeFaqs } from '../data/homeFaq';
 import { getPosts } from '../lib/posts';
@@ -49,7 +50,7 @@ const fmt = (d: Date) => d.toLocaleDateString('en-GB', { day: 'numeric', month: 
       <div class="hero-fan reveal" aria-label="Sculpt Cues on iPhone">
         <Phone shot class="fan a"><img src="/img/hero-teach.webp" alt="Arms and Core class, movement names by segment" width="414" height="900" /></Phone>
         <Phone shot class="fan b"><img src="/img/hero-intensity.webp" alt="Intensity chart for the Arms and Core flow" width="414" height="900" /></Phone>
-        <Phone shot class="fan c"><img src="/img/hero-library.webp" alt="Library: 284 movements in body-area folders" width="414" height="900" /></Phone>
+        <Phone shot class="fan c"><img src="/img/hero-library.webp" alt="Library: 280+ movements in body-area folders" width="414" height="900" /></Phone>
       </div>
     </div>
   </section>
@@ -61,6 +62,8 @@ const fmt = (d: Date) => d.toLocaleDateString('en-GB', { day: 'numeric', month: 
     <div><b class="fit">iPhone + Apple Watch</b><span>Android and iPad coming soon</span></div>
     <div><b>$0</b><span>to download, 7-day annual trial</span></div>
   </div>
+
+  <WhatsNew />
 
   <!-- FLOWS -->
   <section id="features">
@@ -110,7 +113,7 @@ const fmt = (d: Date) => d.toLocaleDateString('en-GB', { day: 'numeric', month: 
       <div class="section-head center reveal">
         <p class="kicker">Powered by Cue Coach<sup>™</sup></p>
         <h2>Finds the beat. Keeps you on it.</h2>
-        <p class="lede">Need help teaching to the music? Cue Coach listens to any music playing out loud and helps pick out the obvious beats, giving you live BPM and cue words. Practice before class, or play it live while you teach.</p>
+        <p class="lede">Need help teaching to the music? Cue Coach listens to any music playing out loud and helps pick out the obvious beats, giving you live BPM and cue words. It finds a new song’s beat faster, holds through breakdowns, and can pulse a pair of words you set yourself. Practice before class, or play it live while you teach.</p>
       </div>
       <div class="cue-stage reveal">
         <CueCoach bpm={120} />
@@ -118,7 +121,7 @@ const fmt = (d: Date) => d.toLocaleDateString('en-GB', { day: 'numeric', month: 
       <div class="three reveal">
         <div class="card glass"><h3>Any streaming service</h3><p class="muted">Spotify, Apple Music, Youtube - anything goes as long as you're playing the song out loud.</p></div>
         <div class="card glass"><h3>On Your Phone</h3><p class="muted">Nothing is recorded, saved or uploaded - we respect your privacy.</p></div>
-        <div class="card glass"><h3>Cue words</h3><p class="muted">Up–Down, In–Out or Left–Right, at half, single or double time.</p></div>
+        <div class="card glass"><h3>Cue words</h3><p class="muted">Up–Down, In–Out, Left–Right, or a pair of your own, at half, single or double time.</p></div>
       </div>
     </div>
   </section>
@@ -129,7 +132,7 @@ const fmt = (d: Date) => d.toLocaleDateString('en-GB', { day: 'numeric', month: 
       <div class="section-head reveal">
         <p class="kicker">Movement Library</p>
         <h2>280+ Built-in Movements (And growing)</h2>
-        <p class="lede">Sculpt Movements are complex and always evolving - we help keep track of what's out there and sort them for easy browsing.</p>
+        <p class="lede">Sculpt Movements are complex and always evolving - we help keep track of what's out there and sort them for easy browsing. Each built-in Movement has a posed figurine, and View in 3D lets you turn it to check the shape from every side.</p>
         <p class="lib-extra"><span class="pill">Customisable</span></p>
         <p class="accent lib-note">Can't find something you just saw online? Add in your custom Movements</p>
       </div>
@@ -177,7 +180,7 @@ const fmt = (d: Date) => d.toLocaleDateString('en-GB', { day: 'numeric', month: 
       <p class="price-note reveal">Prices shown in USD. Actual prices may vary by country and are set in your local currency by the App Store.</p>
       <ul class="ticks center-list reveal">
         <li>Movement library, folders, and your own movements</li>
-        <li>Cue Coach for music playing in the room</li>
+        <li>Cue Coach for music playing in the room, with your own cue words</li>
         <li>Share Flows with other teachers</li>
       </ul>
       <div class="center reveal" style="margin-top:28px"><AppStoreButton size="lg" campaign="site-home-pricing" /></div>
@@ -303,6 +306,7 @@ const fmt = (d: Date) => d.toLocaleDateString('en-GB', { day: 'numeric', month: 
   .split.flip { grid-template-columns: 1fr 1fr; }
   .split h2 { margin: 10px 0 16px; }
   section.tight { padding-top: clamp(40px, 6vw, 70px); }
+  :global(.whats-new) { padding-top: clamp(48px, 7vw, 88px); padding-bottom: 0; }
   .ticks { list-style: none; margin-top: 24px; display: grid; gap: 10px; }
   .ticks li { padding-left: 28px; position: relative; }
   .ticks li::before { content: ''; position: absolute; left: 0; top: 7px; width: 14px; height: 14px; border-radius: 50%; background: var(--ember-gradient); }

@@ -4,11 +4,11 @@ This is the brief for every Blog post, whoever (or whatever) drafts it. Posts ar
 
 ## Who we are
 Sculpt Cues is an iPhone app for sculpt teachers (sculpt = music-driven, low-impact strength classes using bodyweight, light dumbbells, loop bands, balls or a beam). Only describe features listed here:
-- 280+ sculpt, barre and Pilates movements sorted by body part (core, arms, legs, glutes, back, chest), plus custom movements.
+- 280+ sculpt, barre and Pilates movements sorted by body part (core, arms, legs, glutes, back, chest), plus custom movements. Each built-in Movement has a posed figurine. View in 3D lets a teacher turn the figurine to check the shape from every side.
 - Flows: a class made of segments (one segment ≈ one song), with folders, rearranging and suggested next movements. Movements sit inside Segments, and Segments build a Flow. Never write "block" or "blocks".
 - Intensity chart: scoring across 7 body parts (core, glutes, legs, arms, shoulders, back, chest) with an overwork caution and counter-movement suggestions.
-- Cue Coach: listens to any song playing aloud, detects BPM live and pulses Up/Down cues at Half, Single or Double time (also In–Out, Left–Right). Nothing is recorded; audio stays on the phone.
-- Apple Watch is live (watchOS 10 or later, beside the iPhone app on iOS 17 or later). From a Flow it shows the current segment, the movements in it, a timer, notes and what comes next. Say segment, never block.
+- Cue Coach: listens to any song playing aloud, detects BPM live and pulses cue words at Half, Single or Double time. Built-in pairs are Up–Down, In–Out and Left–Right, and teachers can set their own two cue words. Version 1.3 finds a new song’s beat faster and holds steadier through breakdowns. Nothing is recorded; audio stays on the phone.
+- Apple Watch is live (watchOS 10 or later, beside the iPhone app on iOS 17 or later). From a Flow it shows the current segment, the movements in it, a timer, notes and what comes next. Icons mode teaches one Movement at a time with a big figurine. Swipe or turn the Digital Crown to move on. Say segment, never block.
 - Flow sharing: a .sculptflow file other teachers open in the app. Do not promise a public share link.
 - Pricing: $7.99/month, $39.99/year (7-day free trial), $79.99 lifetime.
 - Homepage figures that may be quoted: 280+ built-in movements and 175 countries supported. “$0 to start” means the free download and the 7-day trial on the annual plan, not a lasting free tier. iPhone and Apple Watch are available. Android and iPad are coming soon; do not describe them as available.

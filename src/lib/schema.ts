@@ -54,9 +54,10 @@ export function softwareApplication() {
     featureList: [
       'Plan a class as a Flow, segment by segment',
       '280+ sculpt, barre and Pilates movements, plus your own',
+      'A posed figurine for every built-in Movement, with View in 3D',
       'Intensity chart across seven body parts',
-      'Cue Coach live beat detection',
-      'Apple Watch',
+      'Cue Coach live beat detection, with built-in or custom cue words',
+      'Apple Watch, including Icons mode',
       'Share a Flow with another teacher',
     ],
     publisher: { '@id': ORG_ID },

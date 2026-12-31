@@ -81,7 +81,7 @@ Warm-up tracks for sculpt usually sit around 100 to 115 BPM. That range is set o
 
 Two practical notes. First, the squat to reach and the hinge are written in half time (two counts down, two counts up). If your song is quicker than expected, keep the half-time count rather than speeding the Movement up; our guide to [matching sculpt movements to BPM](/blog/matching-sculpt-movements-to-bpm/) explains half, single and double time. Second, skip tracks with long beatless intros. Thirty seconds of standing around in the first minute of class feels much longer than it is.
 
-If you teach with Sculpt Cues, Cue Coach listens to the song playing in the room, shows its BPM and pulses Up and Down on the beat at half, single or double time. It is useful here because the warm-up is where you set the count everyone will follow for the next 40 minutes.
+If you teach with Sculpt Cues, Cue Coach listens to the song playing in the room, shows its BPM and pulses cue words on the beat at half, single or double time, including a pair you set yourself. It is useful here because the warm-up is where you set the count everyone will follow for the next 40 minutes.
 
 ## Barre class warm-up swaps
 

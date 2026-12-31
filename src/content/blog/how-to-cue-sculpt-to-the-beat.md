@@ -96,7 +96,7 @@ On the day, the playlist and the Flow have different jobs. The playlist is the c
 
 Counting in your head gets harder once you are also watching knees, calling a regressed option and changing a song. [Cue Coach](/cue-coach/) is the BPM counter we built for that moment. It listens through the phone’s microphone to music playing out loud, from Spotify, Apple Music, or any speaker in the room. It does not sign in to a music account. Tap Listen, set the phone down, and it shows a live BPM when it has found the beat.
 
-The circle then pulses a cue word on the count you pick. Half is one cue every two beats, Single is one cue every beat, and Double is two cues per beat. The pairs are Up–Down, In–Out and Left–Right. An 8-dot strip marks where you are in the eight. We don’t record, save or upload the audio. It stays on the phone for that listen, and it stops when you tap Stop.
+The circle then pulses a cue word on the count you pick. Half is one cue every two beats, Single is one cue every beat, and Double is two cues per beat. The built-in pairs are Up–Down, In–Out and Left–Right, and you can set your own two cue words. An 8-dot strip marks where you are in the eight. We don’t record, save or upload the audio. It stays on the phone for that listen, and it stops when you tap Stop.
 
 Use it as a rehearsal tool the first few times: you speak your four-beat cue, and you check that your “row” finishes as the word on the circle changes into the new 1. It will not say the row for you, and it will not pick the phrase out of a muddy room with people talking over a thin speaker. It shows you the beat that is actually in the air, so you can put your words in the right place.
 

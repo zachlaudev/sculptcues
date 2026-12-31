@@ -1,0 +1,111 @@
+---
+interface Props {
+  /** Cue Coach page uses a tighter heading and skips the library cards already covered below. */
+  variant?: 'home' | 'cue';
+}
+const { variant = 'home' } = Astro.props;
+
+const cards = variant === 'cue'
+  ? [
+      {
+        kicker: 'Custom cue',
+        title: 'Your two words, on the beat.',
+        body: 'Keep Up–Down, In–Out or Left–Right, or set a pair of your own in Cue Coach. The circle still pulses at half, single or double time.',
+      },
+      {
+        kicker: 'Faster lock',
+        title: 'A new song, found sooner.',
+        body: 'Cue Coach picks up a new song’s beat faster, and holds steady through breakdowns, so the pulse stays with the music in the room.',
+      },
+      {
+        kicker: 'Still private',
+        title: 'The room stays in the room.',
+        body: 'Cue Coach listens through the microphone. We don’t record, save or upload the audio. There is still no link to a music account.',
+      },
+    ]
+  : [
+      {
+        kicker: 'Library',
+        title: 'A posed figurine for every Movement.',
+        body: 'Each built-in Movement now has its own figurine, so you can spot it at a glance in the Library and in your Flows.',
+      },
+      {
+        kicker: 'View in 3D',
+        title: 'Turn the shape, then teach it.',
+        body: 'Open a Movement and turn the figurine around to check the shape from every side before you put it in a Segment.',
+      },
+      {
+        kicker: 'Apple Watch',
+        title: 'Icons mode, one Movement at a time.',
+        body: 'Teach from the wrist with a big figurine. Swipe or turn the Digital Crown to move on. The Segment list, timer and notes are still there.',
+      },
+      {
+        kicker: 'Cue Coach',
+        title: 'Your cue words, and a steadier beat.',
+        body: 'Set your own two cue words alongside Up–Down, In–Out and Left–Right. Cue Coach finds a new song’s beat faster and holds through breakdowns.',
+      },
+    ];
+---
+<section class:list={['whats-new', variant]} id={variant === 'home' ? 'new-in-1-3' : undefined}>
+  <div class={variant === 'home' ? 'wrap' : undefined}>
+    <div class="section-head reveal">
+      <p class="kicker">New in Sculpt Cues 1.3</p>
+      {variant === 'home' ? (
+        <>
+          <h2>See the Movement. Cue it your way.</h2>
+          <p class="lede">Version 1.3 is on the App Store. Every Movement now has a posed figurine, Cue Coach takes your own two words, and Apple Watch can teach one Movement at a time.</p>
+        </>
+      ) : (
+        <>
+          <h2>What 1.3 adds to Cue Coach.</h2>
+          <p class="lede">Set the words you actually say, and let the beat lock land sooner when the song changes.</p>
+        </>
+      )}
+    </div>
+    <div class:list={['grid', { three: variant === 'cue' }]}>
+      {cards.map((card) => (
+        <article class="card glass reveal">
+          <p class="kicker">{card.kicker}</p>
+          <h3>{card.title}</h3>
+          <p>{card.body}</p>
+        </article>
+      ))}
+    </div>
+    {variant === 'home' && (
+      <ul class="notes reveal">
+        <li>Pictures update automatically, and the app tells you when a new version is out.</li>
+        <li>In the Library, pressing and holding a Movement no longer makes the card jump.</li>
+      </ul>
+    )}
+  </div>
+</section>
+
+<style>
+  .whats-new.cue { padding: 8px 0 8px; }
+  .whats-new.cue .section-head { margin-bottom: 18px; }
+  .whats-new.cue h2 { font-size: clamp(26px, 3.4vw, 36px); }
+  .whats-new h2 { margin: 10px 0 14px; }
+  .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+  .grid.three { grid-template-columns: 1fr; }
+  .card { border-radius: 22px; padding: 24px; }
+  .card h3 { margin: 10px 0 10px; font-size: clamp(22px, 2.2vw, 28px); }
+  .card p:last-child { color: var(--muted); }
+  .notes {
+    list-style: none;
+    display: grid;
+    gap: 8px;
+    margin-top: 18px;
+    color: var(--muted);
+    font-size: 15px;
+  }
+  .notes li { padding-left: 18px; position: relative; }
+  .notes li::before {
+    content: '';
+    position: absolute; left: 0; top: 0.55em;
+    width: 7px; height: 7px; border-radius: 50%;
+    background: var(--ember);
+  }
+  @media (max-width: 900px) {
+    .grid, .grid.three { grid-template-columns: 1fr; }
+  }
+</style>

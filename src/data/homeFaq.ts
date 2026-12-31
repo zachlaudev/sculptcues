@@ -2,7 +2,7 @@
 export const homeFaqs = [
   {
     q: 'What is Sculpt Cues?',
-    a: 'Sculpt Cues is an iPhone app for planning classes. You build each class as a Flow, segment by segment, from a library of 280+ movements or movements you add yourself. An intensity chart scores the work across seven body parts, and Cue Coach finds the beat of any song playing in the room.',
+    a: 'Sculpt Cues is an iPhone app for planning classes. You build each class as a Flow, segment by segment, from a library of 280+ movements or movements you add yourself. Each built-in Movement has a posed figurine you can turn in 3D. An intensity chart scores the work across seven body parts, and Cue Coach finds the beat of any song playing in the room.',
   },
   {
     q: 'Who is Sculpt Cues for?',
@@ -14,7 +14,11 @@ export const homeFaqs = [
   },
   {
     q: 'Does Sculpt Cues work on Apple Watch?',
-    a: 'Yes. Apple Watch support is live. On a Flow you can see the current segment, the movements in it, a timer, notes and what comes next, without picking up your phone. Apple Watch needs watchOS 10 or later. The iPhone app needs iOS 17 or later.',
+    a: 'Yes. Apple Watch support is live. On a Flow you can see the current segment, the movements in it, a timer, notes and what comes next, without picking up your phone. Icons mode teaches one Movement at a time with a big figurine: swipe or turn the Digital Crown to move on. Apple Watch needs watchOS 10 or later. The iPhone app needs iOS 17 or later.',
+  },
+  {
+    q: 'Can I set my own cue words in Cue Coach?',
+    a: 'Yes. Cue Coach still offers Up–Down, In–Out and Left–Right, and you can set your own two cue words. It listens to music playing out loud, shows a live BPM, and pulses the words at half, single or double time. We don’t record, save or upload the audio.',
   },
   {
     q: 'How much does Sculpt Cues cost?',
