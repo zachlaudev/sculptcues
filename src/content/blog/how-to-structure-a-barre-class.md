@@ -2,7 +2,7 @@
 title: "How to structure a barre class: a 45-minute barre class plan"
 description: "How to structure a barre class: the order of sections, timings, counts and BPM, plus a complete 45-minute barre class plan with cues you can teach this week."
 pubDate: 2026-11-26
-updatedDate: 2026-12-15
+updatedDate: 2027-01-01
 author: "The Sculpt Cues Team"
 tags: ["Class planning", "Teaching craft"]
 faq:
@@ -127,6 +127,8 @@ This is the planning order we use: For a longer menu of Movements to pick from i
 5. **Check the balance before you teach.** Barre is leg-heavy by design. Make sure the back of the shoulders, the upper back and the back extensors all get some work, not only the fronts of the thighs and the abdominals.
 
 If you plan in Sculpt Cues, each song becomes a Segment, the Movements sit inside it, and the intensity chart scores the Flow across seven body parts. It flags any area that is doing too much and suggests a counter Movement, which is useful in a class that spends 18 minutes on legs. The same planning logic is in our [45-minute sculpt class template](/blog/how-to-plan-a-sculpt-class/), and our [cueing guide](/blog/how-to-cue-a-squat-lunge-bridge-plank/) has word-for-word cues for squats, lunges, bridges and planks.
+
+If you're teaching barre for the first time, our guide to [how to teach a barre class](/blog/how-to-teach-a-barre-class/) includes a 30-minute intro class and cues to copy.
 
 ## Barre class plans for 30, 50 and 60 minutes
 
