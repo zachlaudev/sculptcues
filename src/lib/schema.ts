@@ -57,6 +57,7 @@ export function softwareApplication() {
       'A posed figurine for every built-in Movement, with View in 3D',
       'Intensity chart across seven body parts',
       'Cue Coach live beat detection, with built-in or custom cue words',
+      'Identify a nearby song with Shazam, then open the song in Apple Music or find it on Spotify',
       'Apple Watch, including Icons mode',
       'Share a Flow with another teacher',
     ],

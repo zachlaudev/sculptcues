@@ -21,6 +21,10 @@ export const homeFaqs = [
     a: 'Yes. Cue Coach still offers Up–Down, In–Out and Left–Right, and you can set your own two cue words. It listens to music playing out loud, shows a live BPM, and pulses the words at half, single or double time. We don’t record, save or upload the audio.',
   },
   {
+    q: 'Can Cue Coach identify a song?',
+    a: 'Yes. Identify a song with Shazam: Cue Coach listens to a song playing nearby and shows the song and its BPM. Listen on Apple Music opens the song in Apple Music. Find on Spotify finds it on Spotify. It does not stream music, control playback or link a music account.',
+  },
+  {
     q: 'How much does Sculpt Cues cost?',
     a: 'Monthly is $7.99, Annual is $39.99 with a 7-day free trial, and Lifetime is $79.99. Prices are in USD. The App Store sets the price in other currencies. Every plan includes the full app.',
   },

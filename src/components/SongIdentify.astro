@@ -1,0 +1,188 @@
+---
+import { identifySongs } from '../data/identifySongs';
+const first = identifySongs[0];
+---
+<section class="song-id reveal" data-song-identify data-songs={JSON.stringify(identifySongs)}>
+  <div class="copy">
+    <a class="shazam-pill" href="https://www.apple.com/apple-music/" aria-label="Identify with Shazam, on Apple Music">
+      <img src="/img/brand/shazam-icon.png" alt="" width="32" height="32" />
+      <span>Identify with Shazam</span>
+    </a>
+    <p class="kicker">Song ID</p>
+    <h2>Name the song, then open it.</h2>
+    <p>We identify any song with Shazam whenever you need to: taking someone else’s class, or hearing a track while you are out. Cue Coach shows the song and its BPM. Listen on Apple Music opens the song in Apple Music. Find on Spotify finds it on Spotify. We do not stream music, control playback or link a music account.</p>
+  </div>
+
+  <div class="card glass identify-card is-static" aria-live="polite">
+    <div class="wave" aria-hidden="true">
+      <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+    </div>
+    <div class="meta">
+      <p class="state" data-identify-state>Identified</p>
+      <p class="title" data-identify-title>{first.title}</p>
+      <p class="artist" data-identify-artist>{first.artist}</p>
+    </div>
+    <p class="bpm"><b data-identify-bpm>{first.bpm}</b><span>BPM</span></p>
+  </div>
+</section>
+
+<script>
+  const roots = [...document.querySelectorAll<HTMLElement>('[data-song-identify]')];
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+  for (const root of roots) {
+    const songs = JSON.parse(root.dataset.songs || '[]') as { title: string; artist: string; bpm: number }[];
+    const state = root.querySelector('[data-identify-state]');
+    const title = root.querySelector('[data-identify-title]');
+    const artist = root.querySelector('[data-identify-artist]');
+    const bpm = root.querySelector('[data-identify-bpm]');
+    const card = root.querySelector('.identify-card');
+    if (!songs.length || !state || !title || !artist || !bpm || !card) continue;
+
+    let index = 0;
+    let timer = 0;
+
+    const showSong = (song: { title: string; artist: string; bpm: number }) => {
+      title.textContent = song.title;
+      artist.textContent = song.artist;
+      bpm.textContent = String(song.bpm);
+    };
+
+    const stop = () => {
+      window.clearTimeout(timer);
+      card.classList.remove('is-listening', 'is-found');
+      card.classList.add('is-static');
+      state.textContent = 'Identified';
+      showSong(songs[0]);
+    };
+
+    const cycle = () => {
+      if (reduce.matches) {
+        stop();
+        return;
+      }
+      card.classList.remove('is-found', 'is-static');
+      card.classList.add('is-listening');
+      state.textContent = 'Listening';
+      title.textContent = 'Listening for a song';
+      artist.textContent = 'Hold the phone near the music';
+      bpm.textContent = '—';
+      timer = window.setTimeout(() => {
+        const song = songs[index % songs.length];
+        showSong(song);
+        card.classList.remove('is-listening');
+        card.classList.add('is-found');
+        state.textContent = 'Identified';
+        index += 1;
+        timer = window.setTimeout(cycle, 2800);
+      }, 1700);
+    };
+
+    if (reduce.matches) stop();
+    else cycle();
+    reduce.addEventListener('change', () => {
+      window.clearTimeout(timer);
+      if (reduce.matches) stop();
+      else cycle();
+    });
+  }
+</script>
+
+<style>
+  .song-id {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(280px, 0.95fr);
+    gap: clamp(18px, 4vw, 36px);
+    align-items: center;
+    margin-top: 8px;
+  }
+  .shazam-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 16px;
+    margin: 0 0 16px;
+    padding: 16px 18px 16px 16px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: rgba(255, 247, 240, 0.06);
+    color: var(--cream);
+    text-decoration: none;
+    font-size: 14px;
+  }
+  .shazam-pill img {
+    width: 32px;
+    height: 32px;
+    display: block;
+  }
+  .song-id h2 { margin: 8px 0 10px; font-size: clamp(24px, 3vw, 34px); }
+  .song-id .copy > p:last-child { color: var(--muted); }
+  .identify-card {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    gap: 14px;
+    align-items: center;
+    padding: 16px 18px;
+    border-radius: 22px;
+    min-height: 96px;
+    overflow: hidden;
+  }
+  .wave {
+    display: flex;
+    align-items: flex-end;
+    gap: 3px;
+    width: 54px;
+    height: 36px;
+  }
+  .wave i {
+    flex: 1;
+    height: 34%;
+    border-radius: 99px;
+    background: var(--ember);
+    opacity: 0.9;
+  }
+  .state {
+    color: var(--peach);
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .title {
+    margin-top: 2px;
+    font-weight: 600;
+    line-height: 1.25;
+  }
+  .artist { color: var(--muted); font-size: 14px; }
+  .bpm { text-align: right; min-width: 3.2em; }
+  .bpm b { display: block; font-size: 28px; line-height: 1; }
+  .bpm span { color: var(--muted); font-size: 12px; letter-spacing: 0.08em; }
+  .is-listening .wave i { animation: listen 0.9s ease-in-out infinite; }
+  .is-listening .wave i:nth-child(2) { animation-delay: 0.08s; }
+  .is-listening .wave i:nth-child(3) { animation-delay: 0.16s; }
+  .is-listening .wave i:nth-child(4) { animation-delay: 0.04s; }
+  .is-listening .wave i:nth-child(5) { animation-delay: 0.2s; }
+  .is-listening .wave i:nth-child(6) { animation-delay: 0.12s; }
+  .is-listening .wave i:nth-child(7) { animation-delay: 0.24s; }
+  .is-listening .wave i:nth-child(8) { animation-delay: 0.1s; }
+  .is-listening .wave i:nth-child(9) { animation-delay: 0.18s; }
+  .is-found .meta, .is-found .bpm { animation: slide-in 0.45s ease; }
+  @keyframes listen {
+    0%, 100% { height: 28%; }
+    50% { height: 100%; }
+  }
+  @keyframes slide-in {
+    from { opacity: 0; transform: translateX(18px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+  @media (max-width: 800px) {
+    .song-id { grid-template-columns: 1fr; }
+    .identify-card { width: 100%; }
+  }
+  @media (max-width: 420px) {
+    .identify-card { gap: 10px; padding: 14px; }
+    .bpm b { font-size: 24px; }
+    .wave { width: 42px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .wave i, .is-found .meta, .is-found .bpm { animation: none; }
+  }
+</style>

@@ -104,7 +104,7 @@ Playing music to a class is different from listening at home, and a personal str
 
 ## Keep the playlist next to the plan
 
-In the Sculpt Cues class planner, each Segment of your class holds its Movements in order, and Segment notes can carry reminders such as "volume down for breath cues" or "start side two on a new song". On Apple Watch, the current Segment shows its Movements, a timer, your notes and what comes next, so you can see what is coming without walking to your phone. If you teach a faster mat class where the room does move with the music, Cue Coach reads the BPM of the music playing in the room and pulses cue words on the beat.
+In the Sculpt Cues class planner, each Segment of your class holds its Movements in order, and Segment notes can carry reminders such as "volume down for breath cues" or "start side two on a new song". On Apple Watch, the current Segment shows its Movements, a timer, your notes and what comes next, so you can see what is coming without walking to your phone. If you teach a faster mat class where the room does move with the music, Cue Coach reads the BPM of the music playing in the room and pulses cue words on the beat. If you take someone else’s class and want the song afterwards, identify it with Shazam, then open the song in Apple Music or find it on Spotify.
 
 <a href="https://apps.apple.com/app/apple-store/id6831637468?pt=128746925&ct=site-blog-pilates-class-music&mt=8" data-app-store>Get Sculpt Cues on the App Store</a> to plan your mat Pilates class as a Flow, one Segment at a time.
 

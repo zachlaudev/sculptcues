@@ -73,7 +73,7 @@ Either way, do a last listen with the plan in front of you:
   <figcaption>Build the Flow so each segment lines up with one song in your sculpt playlist.</figcaption>
 </figure>
 
-If you plan the class in Sculpt Cues, each segment of the Flow is one song, so the playlist and the plan stay in the same shape. Cue Coach can read the BPM of whatever is playing in the room and pulse cue words at half, single or double time, including a pair you set yourself, so you can watch the class instead of counting. On Apple Watch, the same Flow shows the current segment, the movements in it, and what comes next.
+If you plan the class in Sculpt Cues, each segment of the Flow is one song, so the playlist and the plan stay in the same shape. Cue Coach can read the BPM of whatever is playing in the room and pulse cue words at half, single or double time, including a pair you set yourself, so you can watch the class instead of counting. If you hear a song you want for the playlist, you can identify it with Shazam, then open the song in Apple Music or find it on Spotify. On Apple Watch, the same Flow shows the current segment, the movements in it, and what comes next.
 
 ## A short note on playing music in class
 

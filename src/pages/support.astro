@@ -4,7 +4,7 @@ import { supportFaqs } from '../data/supportFaq';
 import { faqPage } from '../lib/schema';
 import { SITE } from '../site';
 ---
-<Page title="Support" kicker="Help" description="Help with Sculpt Cues: Cue Coach, custom cue words, View in 3D, Apple Watch, purchases, Flows and sharing." schema={[faqPage(supportFaqs)]}>
+<Page title="Support" kicker="Help" description="Help with Sculpt Cues: Cue Coach, custom cue words, song ID, View in 3D, Apple Watch, purchases, Flows and sharing." schema={[faqPage(supportFaqs)]}>
   <p>Email <a href={`mailto:${SITE.email}`}>{SITE.email}</a>, or find us on Instagram as <a href={SITE.instagram} target="_blank" rel="noopener">@sculptcues</a>. The newsletter form on the home page is for updates only.</p>
   <h2>Common questions</h2>
   {supportFaqs.map((f) => (

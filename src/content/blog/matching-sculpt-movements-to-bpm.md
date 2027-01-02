@@ -25,7 +25,7 @@ Most sculpt playlists sit between 110 and 135 BPM. The trick is not finding slow
 
 ## Let the app count for you
 
-In Cue Coach, tap Half, Single or Double and the orb pulses at that speed while it listens to the music. You can watch the room instead of counting.
+In Cue Coach, tap Half, Single or Double and the orb pulses at that speed while it listens to the music. You can watch the room instead of counting. If a song is new to you, identify it with Shazam, check the BPM, then open the song in Apple Music or find it on Spotify.
 
 These counts are the ones a [45-minute sculpt class](/blog/how-to-plan-a-sculpt-class/) is planned around.
 
