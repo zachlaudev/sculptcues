@@ -3,7 +3,7 @@ export const SITE = {
   name: 'Sculpt Cues',
   tagline: 'Plan sculpt classes.',
   description:
-    'Plan sculpt, barre and mat Pilates classes on iPhone and Apple Watch. Flows, a 280+ movement library, an intensity chart and Cue Coach.',
+    'Plan sculpt, barre and mat Pilates classes on iPhone and Apple Watch. Flows, a 280+ movement library with posed figurines, an intensity chart and Cue Coach.',
   email: 'hello@sculptcues.com',
   appStoreUrl: 'https://apps.apple.com/us/app/sculpt-cues-plan-your-class/id6831637468',
   instagram: 'https://www.instagram.com/sculptcues/',

@@ -105,7 +105,7 @@ The best sculpt class planner is the one you will actually open five minutes bef
 
 <figure>
   <img src="/img/hero-library.webp" alt="Sculpt class planner movement library inside Sculpt Cues, sorted by body area" loading="lazy" width="320" height="696" />
-  <figcaption>280+ sculpt, barre and Pilates Movements sorted by body area so you can fill any Segment in seconds.</figcaption>
+  <figcaption>280+ sculpt, barre and Pilates Movements sorted by body area so you can fill any Segment in seconds. Each built-in Movement now has a posed figurine you can turn in 3D.</figcaption>
 </figure>
 
 ## Pre-class sculpt workout sequence audit

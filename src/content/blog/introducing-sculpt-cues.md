@@ -13,7 +13,7 @@ Most of us plan in notes apps and count beats in our heads. Sculpt Cues brings b
 
 ## Plan the class
 
-Build a **Flow** – your class – out of segments, one per song. Pick from 280+ movements sorted by body part, or add your own. As you build, Sculpt Cues suggests what could come next.
+Build a **Flow** – your class – out of segments, one per song. Pick from 280+ movements sorted by body part, or add your own. Each built-in Movement has a posed figurine you can turn in 3D. As you build, Sculpt Cues suggests what could come next.
 
 ## Check the load
 
@@ -21,7 +21,7 @@ Every movement is scored across seven body parts. Open the Intensity chart and y
 
 ## Cue the beat
 
-Play any song out loud and Cue Coach finds the BPM live, then pulses Up and Down cues on the beat. Half time for slow presses, double time for pulses. The audio never leaves your phone.
+Play any song out loud and Cue Coach finds the BPM live, then pulses cue words on the beat. Half time for slow presses, double time for pulses. You can keep Up–Down, In–Out or Left–Right, or set a pair of your own. The audio never leaves your phone.
 
 ## Get it now
 

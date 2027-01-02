@@ -1,0 +1,181 @@
+---
+const models = [
+  { id: 'ball-pike', label: 'Ball Pike', src: '/models/lib-187.glb', poster: '/img/figurines/figurine-loop-poster.webp', alt: 'Ball Pike figurine, ready to turn in 3D' },
+  { id: 'arabesque', label: 'Arabesque', src: '/models/arabesque.glb', poster: '/img/figurines/arabesque-320.webp', alt: 'Arabesque figurine, ready to turn in 3D' },
+  { id: 'goblet-plie-squat', label: 'Goblet Plié Squat', src: '/models/goblet-plie-squat.glb', poster: '/img/figurines/goblet-plie-squat-320.webp', alt: 'Goblet Plié Squat figurine, ready to turn in 3D' },
+];
+---
+<figure class="figurine-viewer" data-figurine-viewer>
+  <div class="stage">
+    <img
+      class="poster"
+      src={models[0].poster}
+      alt={models[0].alt}
+      width="480"
+      height="598"
+      loading="lazy"
+      decoding="async"
+      data-viewer-poster
+    />
+  </div>
+  <div class="chips" role="group" aria-label="Choose a figurine">
+    {models.map((model, index) => (
+      <button
+        type="button"
+        class:list={['chip', { on: index === 0 }]}
+        data-model={model.src}
+        data-poster={model.poster}
+        data-alt={model.alt}
+        aria-pressed={index === 0 ? 'true' : 'false'}
+      >
+        {model.label}
+      </button>
+    ))}
+  </div>
+  <figcaption>Drag to turn · Pinch to zoom</figcaption>
+</figure>
+
+<script>
+  const roots = [...document.querySelectorAll<HTMLElement>('[data-figurine-viewer]')];
+  if (roots.length) {
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+    let loading: Promise<void> | null = null;
+
+    const loadViewer = () => {
+      if (!loading) {
+        loading = (async () => {
+          const globalConfig = ((window as any).ModelViewerElement ||= {});
+          globalConfig.dracoDecoderLocation = '/draco/';
+          await import('@google/model-viewer');
+        })();
+      }
+      return loading;
+    };
+
+    const mount = async (root: HTMLElement) => {
+      if (root.dataset.ready === '1') return;
+      root.dataset.ready = '1';
+      await loadViewer();
+      const stage = root.querySelector('.stage');
+      const poster = root.querySelector<HTMLImageElement>('[data-viewer-poster]');
+      if (!stage || !poster) return;
+
+      const viewer = document.createElement('model-viewer');
+      const active = root.querySelector<HTMLButtonElement>('.chip.on') ?? root.querySelector<HTMLButtonElement>('.chip');
+      viewer.setAttribute('src', active?.dataset.model ?? '/models/lib-187.glb');
+      viewer.setAttribute('poster', active?.dataset.poster ?? poster.src);
+      viewer.setAttribute('alt', active?.dataset.alt ?? poster.alt);
+      viewer.setAttribute('camera-controls', '');
+      viewer.setAttribute('touch-action', 'pan-y');
+      viewer.setAttribute('interaction-prompt', 'none');
+      viewer.setAttribute('camera-orbit', '22deg 68deg 105%');
+      viewer.setAttribute('field-of-view', '32deg');
+      viewer.setAttribute('min-camera-orbit', 'auto 40deg auto');
+      viewer.setAttribute('max-camera-orbit', 'auto 85deg auto');
+      viewer.setAttribute('environment-image', 'neutral');
+      viewer.setAttribute('exposure', '1.12');
+      viewer.setAttribute('shadow-intensity', '0.55');
+      viewer.setAttribute('shadow-softness', '0.85');
+      viewer.setAttribute('auto-rotate-delay', '1800');
+      viewer.setAttribute('rotation-per-second', '12deg');
+      if (!reduce.matches) viewer.setAttribute('auto-rotate', '');
+      stage.append(viewer);
+      viewer.addEventListener('load', () => {
+        poster.hidden = true;
+        root.classList.add('is-live');
+      });
+
+      root.querySelectorAll<HTMLButtonElement>('.chip').forEach((chip) => {
+        chip.addEventListener('click', () => {
+          root.querySelectorAll('.chip').forEach((other) => {
+            other.classList.toggle('on', other === chip);
+            other.setAttribute('aria-pressed', other === chip ? 'true' : 'false');
+          });
+          poster.hidden = false;
+          poster.src = chip.dataset.poster ?? poster.src;
+          poster.alt = chip.dataset.alt ?? poster.alt;
+          root.classList.remove('is-live');
+          viewer.setAttribute('poster', chip.dataset.poster ?? '');
+          viewer.setAttribute('alt', chip.dataset.alt ?? '');
+          viewer.setAttribute('src', chip.dataset.model ?? '');
+          viewer.setAttribute('camera-orbit', '22deg 68deg 105%');
+        });
+      });
+
+      reduce.addEventListener('change', () => {
+        if (reduce.matches) viewer.removeAttribute('auto-rotate');
+        else viewer.setAttribute('auto-rotate', '');
+      });
+    };
+
+    const io = new IntersectionObserver((entries) => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        io.unobserve(entry.target);
+        mount(entry.target as HTMLElement);
+      }
+    }, { rootMargin: '280px 0px' });
+
+    for (const root of roots) io.observe(root);
+  }
+</script>
+
+<style>
+  .figurine-viewer {
+    margin: 0;
+    width: min(100%, 420px);
+    display: grid;
+    gap: 12px;
+    justify-items: center;
+  }
+  .stage {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 480 / 598;
+    border-radius: 28px;
+    overflow: hidden;
+    background:
+      radial-gradient(80% 70% at 50% 18%, rgba(255, 114, 90, 0.22), transparent 62%),
+      linear-gradient(180deg, #2a1010 0%, #140a0a 100%);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.42), 0 0 0 1px rgba(255, 255, 255, 0.1);
+  }
+  .poster, .stage :global(model-viewer) {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+  .stage :global(model-viewer) {
+    background: transparent;
+    --poster-color: transparent;
+    touch-action: pan-y;
+  }
+  .is-live .poster { opacity: 0; }
+  .chips {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+  .chip {
+    border: 1px solid var(--line);
+    background: rgba(255, 247, 240, 0.06);
+    color: var(--cream);
+    border-radius: 999px;
+    padding: 7px 12px;
+    font: inherit;
+    font-size: 13px;
+    cursor: pointer;
+  }
+  .chip.on {
+    background: var(--ember);
+    border-color: transparent;
+    color: #fff;
+  }
+  .chip:focus-visible { outline: 2px solid var(--peach); outline-offset: 3px; }
+  figcaption {
+    color: var(--muted);
+    font-size: 13px;
+  }
+</style>

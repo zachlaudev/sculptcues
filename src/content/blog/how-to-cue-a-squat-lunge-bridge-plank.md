@@ -153,7 +153,7 @@ Most cueing problems are extra words, not missing ones. In IDEA's [Group Exercis
 
 ## Plan the cues with the class
 
-Write your cues where you write the class. In Sculpt Cues, a Flow keeps your notes with the Segments, so the one set-up cue and the one fix you want to remember are there when you teach. On Apple Watch, the current Segment shows its Movements, a timer, your notes and what comes next. On the phone, Cue Coach pulses Up and Down on the beat of whatever is playing, so you can watch the room instead of counting in your head. If you are building the class from scratch, start with our [45-minute sculpt class template](/blog/how-to-plan-a-sculpt-class/).
+Write your cues where you write the class. In Sculpt Cues, a Flow keeps your notes with the Segments, so the one set-up cue and the one fix you want to remember are there when you teach. On Apple Watch, the current Segment shows its Movements, a timer, your notes and what comes next. On the phone, Cue Coach pulses cue words on the beat of whatever is playing, including a pair you set yourself, so you can watch the room instead of counting in your head. If you are building the class from scratch, start with our [45-minute sculpt class template](/blog/how-to-plan-a-sculpt-class/).
 
 ## How to cue: quick answers
 

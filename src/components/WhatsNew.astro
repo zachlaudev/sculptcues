@@ -1,0 +1,153 @@
+---
+import AppShot from './AppShot.astro';
+import FigurineViewer from './FigurineViewer.astro';
+import WatchModes from './WatchModes.astro';
+
+interface Props {
+  variant?: 'home' | 'cue';
+}
+const { variant = 'home' } = Astro.props;
+---
+<section class:list={['whats-new', variant]} id={variant === 'home' ? 'new-in-1-3' : undefined}>
+  <div class={variant === 'home' ? 'wrap' : undefined}>
+    <div class="section-head reveal">
+      <p class="kicker">New in Sculpt Cues 1.3</p>
+      {variant === 'home' ? (
+        <>
+          <h2>See the Movement. Cue it your way.</h2>
+          <p class="lede">Version 1.3 is on the App Store. Every Movement now has a posed figurine, Cue Coach takes your own two words, and Apple Watch can teach one Movement at a time.</p>
+        </>
+      ) : (
+        <>
+          <h2>What 1.3 adds to Cue Coach.</h2>
+          <p class="lede">Set the words you actually say, and let the beat lock land sooner when the song changes.</p>
+        </>
+      )}
+    </div>
+
+    {variant === 'home' ? (
+      <div class="shots">
+        <article class="feature reveal">
+          <AppShot
+            name="library-icons"
+            alt="Sculpt Cues Library list with a posed figurine beside each Movement"
+            lazy
+          />
+          <div>
+            <p class="kicker">Library</p>
+            <h3>A posed figurine for every Movement.</h3>
+            <p>Each built-in Movement now has its own figurine, so you can spot it at a glance in the Library and in your Flows.</p>
+          </div>
+        </article>
+        <article class="feature flip reveal">
+          <AppShot
+            name="movement-detail"
+            alt="Ball Pike Movement detail with its posed figurine and the View in 3D button"
+            lazy
+          />
+          <div>
+            <p class="kicker">Movement detail</p>
+            <h3>Open a Movement and check the shape.</h3>
+            <p>The detail page shows the posed figurine, what the Movement works, and View in 3D when you want to turn it around.</p>
+          </div>
+        </article>
+        <article class="feature viewer reveal">
+          <FigurineViewer />
+          <div>
+            <p class="kicker">View in 3D</p>
+            <h3>Turn the shape, then teach it.</h3>
+            <p>Open a Movement and turn the figurine around to check the shape from every side before you put it in a Segment. Drag to turn, pinch to zoom.</p>
+          </div>
+        </article>
+        <article class="feature flip reveal">
+          <AppShot
+            name="custom-cue"
+            alt="Cue Coach Customise cue sheet with the example words Lift and Drop"
+            lazy
+          />
+          <div>
+            <p class="kicker">Cue Coach</p>
+            <h3>Your two words, on the beat.</h3>
+            <p>Keep Up–Down, In–Out or Left–Right, or set a pair of your own. Cue Coach finds a new song’s beat faster and holds steady through breakdowns.</p>
+          </div>
+        </article>
+        <WatchModes />
+      </div>
+    ) : (
+      <div class="cue-grid">
+        <article class="feature reveal">
+          <AppShot
+            name="custom-cue"
+            alt="Cue Coach Customise cue sheet with the example words Lift and Drop"
+            lazy
+          />
+          <div>
+            <p class="kicker">Custom cue</p>
+            <h3>Your two words, on the beat.</h3>
+            <p>Keep Up–Down, In–Out or Left–Right, or set a pair of your own in Cue Coach. The circle still pulses at half, single or double time.</p>
+          </div>
+        </article>
+        <div class="cue-notes">
+          <article class="card glass reveal">
+            <p class="kicker">Faster lock</p>
+            <h3>A new song, found sooner.</h3>
+            <p>Cue Coach picks up a new song’s beat faster, and holds steady through breakdowns, so the pulse stays with the music in the room.</p>
+          </article>
+          <article class="card glass reveal">
+            <p class="kicker">Still private</p>
+            <h3>The room stays in the room.</h3>
+            <p>Cue Coach listens through the microphone. We don’t record, save or upload the audio. There is still no link to a music account.</p>
+          </article>
+        </div>
+      </div>
+    )}
+
+    {variant === 'home' && (
+      <ul class="notes reveal">
+        <li>Pictures update automatically, and the app tells you when a new version is out.</li>
+        <li>In the Library, pressing and holding a Movement no longer makes the card jump.</li>
+      </ul>
+    )}
+  </div>
+</section>
+
+<style>
+  .whats-new.cue { padding: 8px 0 8px; }
+  .whats-new.cue .section-head { margin-bottom: 18px; }
+  .whats-new.cue h2 { font-size: clamp(26px, 3.4vw, 36px); }
+  .whats-new h2 { margin: 10px 0 14px; }
+  .shots, .cue-grid { display: grid; gap: 28px; }
+  .feature {
+    display: grid;
+    grid-template-columns: minmax(0, 320px) minmax(0, 1fr);
+    gap: clamp(20px, 4vw, 48px);
+    align-items: center;
+  }
+  .feature.flip { grid-template-columns: minmax(0, 1fr) minmax(0, 320px); }
+  .feature.viewer { grid-template-columns: minmax(0, 420px) minmax(0, 1fr); }
+  .feature.flip :global(.app-shot) { order: 2; }
+  .feature h3, .card h3, .watch h3 { margin: 10px 0 10px; font-size: clamp(22px, 2.2vw, 28px); }
+  .feature p:last-child, .card p:last-child, .watch p:last-child { color: var(--muted); }
+  .card, .watch { border-radius: 22px; padding: 24px; }
+  .cue-notes { display: grid; gap: 14px; }
+  .notes {
+    list-style: none;
+    display: grid;
+    gap: 8px;
+    margin-top: 22px;
+    color: var(--muted);
+    font-size: 15px;
+  }
+  .notes li { padding-left: 18px; position: relative; }
+  .notes li::before {
+    content: '';
+    position: absolute; left: 0; top: 0.55em;
+    width: 7px; height: 7px; border-radius: 50%;
+    background: var(--ember);
+  }
+  @media (max-width: 800px) {
+    .feature, .feature.flip, .feature.viewer { grid-template-columns: 1fr; justify-items: center; }
+    .feature.flip :global(.app-shot) { order: 0; }
+    .feature > div { width: 100%; }
+  }
+</style>

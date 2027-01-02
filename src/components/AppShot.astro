@@ -1,0 +1,99 @@
+---
+interface Props {
+  name: 'movement-detail' | 'library-icons' | 'view-in-3d' | 'custom-cue';
+  alt: string;
+  lazy?: boolean;
+  video?: boolean;
+  class?: string;
+}
+const { name, alt, lazy = true, video = false, class: cls } = Astro.props;
+const widths = [402, 804, 1206];
+const avif = widths.map((w) => `/img/app/${name}-${w}.avif ${w}w`).join(', ');
+const webp = widths.map((w) => `/img/app/${name}-${w}.webp ${w}w`).join(', ');
+const fallback = `/img/app/${name}-804.webp`;
+const loading = lazy ? 'lazy' : 'eager';
+---
+<figure class:list={['app-shot', cls, { video }]}>
+  {video ? (
+    <>
+      <video
+        class="motion"
+        muted
+        loop
+        playsinline
+        autoplay
+        preload={lazy ? 'none' : 'metadata'}
+        poster="/img/app/view-in-3d-poster.webp"
+        aria-label={alt}
+        data-loop-video
+      >
+        <source src="/video/view-in-3d.webm" type="video/webm" />
+        <source src="/video/view-in-3d.mp4" type="video/mp4" />
+      </video>
+      <picture class="still">
+        <source type="image/avif" srcset="/img/app/view-in-3d-poster.avif" />
+        <img src="/img/app/view-in-3d-poster.webp" alt={alt} width="804" height="1748" loading={loading} decoding="async" />
+      </picture>
+    </>
+  ) : (
+    <picture>
+      <source type="image/avif" srcset={avif} sizes="(max-width: 520px) 78vw, 320px" />
+      <source type="image/webp" srcset={webp} sizes="(max-width: 520px) 78vw, 320px" />
+      <img src={fallback} alt={alt} width="804" height="1748" loading={loading} decoding="async" />
+    </picture>
+  )}
+</figure>
+
+<script>
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const videos = () => [...document.querySelectorAll<HTMLVideoElement>('[data-loop-video]')];
+
+  const sync = () => {
+    for (const video of videos()) {
+      if (reduce.matches) {
+        video.pause();
+        video.removeAttribute('autoplay');
+      } else if (video.dataset.visible === '1') {
+        video.play().catch(() => {});
+      }
+    }
+  };
+
+  const io = new IntersectionObserver((entries) => {
+    for (const entry of entries) {
+      const video = entry.target as HTMLVideoElement;
+      video.dataset.visible = entry.isIntersecting ? '1' : '0';
+      if (reduce.matches) {
+        video.pause();
+        continue;
+      }
+      if (entry.isIntersecting) video.play().catch(() => {});
+      else video.pause();
+    }
+  }, { threshold: 0.35 });
+
+  for (const video of videos()) io.observe(video);
+  reduce.addEventListener('change', sync);
+  sync();
+</script>
+
+<style>
+  .app-shot {
+    margin: 0;
+    width: min(100%, 320px);
+    border-radius: 28px;
+    overflow: hidden;
+    background: #120808;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.42), 0 0 0 1px rgba(255, 255, 255, 0.1);
+  }
+  .app-shot img, .app-shot video {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .still { display: none; }
+  @media (prefers-reduced-motion: reduce) {
+    .video .motion { display: none; }
+    .video .still { display: block; }
+  }
+</style>

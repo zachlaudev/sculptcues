@@ -80,7 +80,7 @@ The holiday line is worth retiring in December especially. Vogel's article notes
 
 ## Keep your motivational cues with the class
 
-Write two or three motivational lines into the plan for the Segments where people usually fade, such as the second side of a long glute series or the last core Segment. In the Sculpt Cues class planner, a Flow keeps your notes with each Segment, so those lines sit next to the Movements they belong to. On Apple Watch, the current Segment shows its Movements, a timer, your notes and what comes next. In a beat-driven class, Cue Coach can read the BPM of the music in the room and pulse Up and Down on the beat, which leaves more of your attention for watching faces and choosing the right moment to encourage.
+Write two or three motivational lines into the plan for the Segments where people usually fade, such as the second side of a long glute series or the last core Segment. In the Sculpt Cues class planner, a Flow keeps your notes with each Segment, so those lines sit next to the Movements they belong to. On Apple Watch, the current Segment shows its Movements, a timer, your notes and what comes next. In a beat-driven class, Cue Coach can read the BPM of the music in the room and pulse cue words on the beat, including a pair you set yourself, which leaves more of your attention for watching faces and choosing the right moment to encourage.
 
 <a href="https://apps.apple.com/app/apple-store/id6831637468?pt=128746925&ct=site-blog-motivational-cues-for-fitness-instructors&mt=8" data-app-store>Get Sculpt Cues on the App Store</a> to keep your cues in the notes of every Segment.
 

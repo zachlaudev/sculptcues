@@ -1,0 +1,82 @@
+---
+interface Props {
+  alt: string;
+  lazy?: boolean;
+  class?: string;
+}
+const { alt, lazy = true, class: cls } = Astro.props;
+const loading = lazy ? 'lazy' : 'eager';
+---
+<figure class:list={['figurine-loop', cls]}>
+  <video
+    class="motion"
+    muted
+    loop
+    playsinline
+    autoplay
+    preload={lazy ? 'none' : 'metadata'}
+    poster="/img/figurines/figurine-loop-poster.webp"
+    aria-label={alt}
+    data-loop-video
+  >
+    <source src="/video/figurine-3d-loop.mp4" type="video/mp4" />
+  </video>
+  <picture class="still">
+    <source type="image/avif" srcset="/img/figurines/figurine-loop-poster.avif" />
+    <img src="/img/figurines/figurine-loop-poster.webp" alt={alt} width="480" height="598" loading={loading} decoding="async" />
+  </picture>
+</figure>
+
+<script>
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const videos = () => [...document.querySelectorAll<HTMLVideoElement>('.figurine-loop [data-loop-video]')];
+
+  const sync = () => {
+    for (const video of videos()) {
+      if (reduce.matches) {
+        video.pause();
+        video.removeAttribute('autoplay');
+      } else if (video.dataset.visible === '1') {
+        video.play().catch(() => {});
+      }
+    }
+  };
+
+  const io = new IntersectionObserver((entries) => {
+    for (const entry of entries) {
+      const video = entry.target as HTMLVideoElement;
+      video.dataset.visible = entry.isIntersecting ? '1' : '0';
+      if (reduce.matches) {
+        video.pause();
+        continue;
+      }
+      if (entry.isIntersecting) video.play().catch(() => {});
+      else video.pause();
+    }
+  }, { threshold: 0.35 });
+
+  for (const video of videos()) io.observe(video);
+  reduce.addEventListener('change', sync);
+  sync();
+</script>
+
+<style>
+  .figurine-loop {
+    margin: 0;
+    width: min(100%, 320px);
+    border-radius: 28px;
+    overflow: hidden;
+    background: #1a0c0c;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.42), 0 0 0 1px rgba(255, 255, 255, 0.1);
+  }
+  .figurine-loop video, .figurine-loop img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .still { display: none; }
+  @media (prefers-reduced-motion: reduce) {
+    .figurine-loop .motion { display: none; }
+    .figurine-loop .still { display: block; }
+  }
+</style>

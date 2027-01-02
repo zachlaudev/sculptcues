@@ -199,7 +199,7 @@ Swap any song for one you love, as long as it's a similar length and tempo. Keep
 
 ## Plan it in Sculpt Cues instead
 
-Notes works. If you'd rather plan on a tool built for this, the same class fits Sculpt Cues: each song becomes a Segment, the Movements sit inside each Segment, and the Segments build your Flow. Cue Coach listens to the music in the room and pulses Up and Down cues at half, single or double time. On Apple Watch, you see the current Segment, its Movements, a timer and what's next, without picking up your phone.
+Notes works. If you'd rather plan on a tool built for this, the same class fits Sculpt Cues: each song becomes a Segment, the Movements sit inside each Segment, and the Segments build your Flow. Cue Coach listens to the music in the room and pulses cue words at half, single or double time, including a pair you set yourself. On Apple Watch, you see the current Segment, its Movements, a timer and what's next, without picking up your phone.
 
 ## Sculpt class playlist: quick answers
 

@@ -91,7 +91,7 @@ Praise what you saw, not how anyone looks. And if you promised something at the 
 
 The middle of class is where a script gets in the way. You need to watch the room, count, and change the plan if a song runs short. That is a job for the Flow, not a script.
 
-In the Sculpt Cues class planner, a Flow holds your Movements inside Segments, and each Segment can carry notes, so your opening lines can sit in the notes of the first Segment and your closing lines in the last. On Apple Watch, the current Segment shows its Movements, a timer, your notes and what comes next, so you can glance at your opening instead of memorising it. In a beat-driven class, Cue Coach reads the BPM of the music in the room and pulses Up and Down on the beat, which keeps the counting side of the class off your mind.
+In the Sculpt Cues class planner, a Flow holds your Movements inside Segments, and each Segment can carry notes, so your opening lines can sit in the notes of the first Segment and your closing lines in the last. On Apple Watch, the current Segment shows its Movements, a timer, your notes and what comes next, so you can glance at your opening instead of memorising it. In a beat-driven class, Cue Coach reads the BPM of the music in the room and pulses cue words on the beat, including a pair you set yourself, which keeps the counting side of the class off your mind.
 
 <a href="https://apps.apple.com/app/apple-store/id6831637468?pt=128746925&ct=site-blog-yoga-sculpt-class-script&mt=8" data-app-store>Get Sculpt Cues on the App Store</a> to keep your opening and closing lines with the Flow they belong to.
 

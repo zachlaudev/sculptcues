@@ -1,5 +1,7 @@
 ---
 import Guide from '../layouts/Guide.astro';
+import AppShot from '../components/AppShot.astro';
+import FigurineLoop from '../components/FigurineLoop.astro';
 ---
 <Guide
   title="Barre Class Planner for Instructors"
@@ -15,12 +17,20 @@ import Guide from '../layouts/Guide.astro';
     </article>
     <article class="card glass">
       <h2>A library you can teach from.</h2>
-      <p>The library holds 280+ sculpt, barre and Pilates movements, sorted by body part, plus movements you add yourself. Share a Flow with another teacher as a .sculptflow file. Movements you created travel with it. Catalogue movements they already have are not sent again.</p>
+      <p>The library holds 280+ sculpt, barre and Pilates movements, sorted by body part, plus movements you add yourself. Each built-in Movement has a posed figurine, and View in 3D lets you turn it to check the shape from every side. Share a Flow with another teacher as a .sculptflow file. Movements you created travel with it. Catalogue movements they already have are not sent again.</p>
+      <div class="shot-row">
+        <AppShot name="library-icons" alt="Sculpt Cues Library list with a posed figurine beside each Movement" lazy />
+        <FigurineLoop alt="Ball Pike figurine slowly turning, as in View in 3D" lazy />
+      </div>
     </article>
     <article class="card glass">
       <h2>Check the load, then cue the beat.</h2>
-      <p>The intensity chart scores the Flow across core, glutes, legs, arms, shoulders, back and chest, and flags when one area is carrying the class. Cue Coach listens to the music in the room and shows a live BPM pulse. Apple Watch shows the current segment, the movements in it, a timer, notes and what comes next.</p>
+      <p>The intensity chart scores the Flow across core, glutes, legs, arms, shoulders, back and chest, and flags when one area is carrying the class. Cue Coach listens to the music in the room, shows a live BPM pulse, and can use Up–Down, In–Out, Left–Right or a pair of cue words you set yourself. Apple Watch shows the current segment, the movements in it, a timer, notes and what comes next. Icons mode teaches one Movement at a time with a big figurine.</p>
     </article>
     <p>Sculpt Cues is for instructors planning group classes. It is not a workout app for students.</p>
   </div>
 </Guide>
+
+<style>
+  .shot-row { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; margin-top: 18px; }
+</style>

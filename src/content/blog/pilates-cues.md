@@ -106,7 +106,7 @@ A cue card is one Movement, written the way you will say it:
 
 ## Keep your cues with the class
 
-In the Sculpt Cues class planner, a Flow keeps your notes with each Segment, so the one setup cue and the one image you want to remember sit next to the Movement. On Apple Watch, the current Segment shows its Movements, a timer and your notes, which helps when you are kneeling beside someone's mat. If you are planning the sequence itself, our [mat Pilates sequence builder](/mat-pilates-sequence-builder/) has a 45-minute template by Segment.
+In the Sculpt Cues class planner, a Flow keeps your notes with each Segment, so the one setup cue and the one image you want to remember sit next to the Movement. On Apple Watch, the current Segment shows its Movements, a timer and your notes, which helps when you are kneeling beside someone's mat. Icons mode can show one Movement at a time with a big figurine. If you are planning the sequence itself, our [mat Pilates sequence builder](/mat-pilates-sequence-builder/) has a 45-minute template by Segment.
 
 <a href="https://apps.apple.com/app/apple-store/id6831637468?pt=128746925&ct=site-blog-pilates-cues&mt=8" data-app-store>Get Sculpt Cues on the App Store</a> to keep your Pilates cues in the notes of every Segment.
 
